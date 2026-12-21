@@ -86,9 +86,10 @@ def detaylari_goster(sonuc: ZincirSonucu, surumler: dict) -> None:
             if f:
                 k[3].metric("Geri ödeme", f"{tr_sayi(f['basit_geri_odeme_yil'], 1)} yıl")
             gunes = sonuc.hesap.sonuclar.get("sehir_gunes_verisi", {})
-            profil = aylik_uretim_profili(gunes.get("sehir", ""), s["kurulu_guc_kwp"])
+            profil = aylik_uretim_profili(gunes.get("sehir", ""), s["yillik_uretim_kwh"])
             if profil:
-                st.caption(f"Aylık üretim tahmini, {gunes['sehir']} (güney cephe, kWh)")
+                st.caption(f"Aylık üretim tahmini, {gunes['sehir']} (kWh; toplam = yıllık üretim, "
+                           "aylık dağılım PVGIS profilinden)")
                 st.bar_chart(pd.DataFrame({"Üretim (kWh)": profil}, index=pd.Index(AYLAR, name="Ay")),
                              sort=False)
         else:

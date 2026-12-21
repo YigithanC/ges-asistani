@@ -47,12 +47,17 @@ def mevcut_sehirler() -> list[str]:
     return [r["sehir"] for r in _sehir_tablosu().values()]
 
 
-def aylik_uretim_profili(sehir: str, kurulu_guc_kwp: float) -> list[float] | None:
-    """Arayüz grafiği için: güney cephede 12 aylık üretim (kWh). Araç değildir."""
+def aylik_uretim_profili(sehir: str, yillik_uretim_kwh: float) -> list[float] | None:
+    """Arayüz grafiği için 12 aylık üretim (kWh). Araç değildir.
+
+    Aylık dağılımın şekli şehrin güney cephe profilinden alınır ve toplamı hesaplanan
+    yıllık üretime eşit olacak şekilde ölçeklenir (çatı yönü farkı yıllık toplamda zaten var).
+    """
     profil = _aylik_tablo().get(_normalize(sehir))
     if profil is None:
         return None
-    return [round(v * kurulu_guc_kwp, 1) for v in profil]
+    toplam = sum(profil)
+    return [round(v / toplam * yillik_uretim_kwh, 1) for v in profil]
 
 
 # ---------------------------------------------------------------------------
@@ -175,7 +180,7 @@ def sistem_boyutlandir(
         "panel_sayisi": panel_sayisi,
         "kurulu_guc_kwp": round(kurulu_kwp, 2),
         "inverter_gucu_kw": inverter_kw,
-        "yillik_uretim_kwh": round(yillik_uretim, 0),
+        "yillik_uretim_kwh": round(yillik_uretim),
         "tuketim_karsilama_yuzde": round(100 * yillik_uretim / yillik_tuketim_kwh, 1),
         "gereken_cati_alani_m2": round(panel_sayisi * panel_basina_alan, 1),
         "cati_alani_sinirliyor": cati_sinirli,
@@ -221,15 +226,15 @@ def finansal_analiz(
         toplam_tasarruf += min(uretim, yillik_tuketim_kwh) * birim_fiyat_tl_kwh
 
     sonuc = {
-        "yatirim_maliyeti_tl": round(maliyet, 0),
-        "ilk_yil_tasarruf_tl": round(ilk_yil_tasarruf, 0),
+        "yatirim_maliyeti_tl": round(maliyet),
+        "ilk_yil_tasarruf_tl": round(ilk_yil_tasarruf),
         "basit_geri_odeme_yil": round(maliyet / ilk_yil_tasarruf, 1),
-        "toplam_tasarruf_25_yil_tl": round(toplam_tasarruf, 0),
-        "net_kazanc_25_yil_tl": round(toplam_tasarruf - maliyet, 0),
-        "degerlendirilmeyen_fazla_uretim_kwh": round(max(0.0, yillik_uretim_kwh - yillik_tuketim_kwh), 0),
+        "toplam_tasarruf_25_yil_tl": round(toplam_tasarruf),
+        "net_kazanc_25_yil_tl": round(toplam_tasarruf - maliyet),
+        "degerlendirilmeyen_fazla_uretim_kwh": round(max(0.0, yillik_uretim_kwh - yillik_tuketim_kwh)),
     }
     if butce_tl and butce_tl > 0:
-        sonuc["butce_tl"] = round(butce_tl, 0)
+        sonuc["butce_tl"] = round(butce_tl)
         sonuc["butce_yeterli"] = butce_tl >= maliyet
         sonuc["butceyle_alinabilecek_kwp"] = round(butce_tl / kurulum_maliyeti_tl_kwp, 2)
     return sonuc

@@ -34,13 +34,19 @@ def test_sayi_dayanagi_uydurma_sayiyi_bulur():
 
 
 def test_sayi_dayanagi_liste_numaralarini_saymaz():
-    toplam, _ = sayi_dayanagi("1. Birinci\n2. İkinci", izinli_sayilar({}))
+    toplam, _ = sayi_dayanagi("1. Birinci\n2. İkinci\n### 3. Başlık", izinli_sayilar({}))
     assert toplam == 0
+
+
+def test_izinli_sayilar_metin_icindeki_sayilari_alir():
+    assert 5.3 in izinli_sayilar({"kaynak": "PVGIS 5.3, 30° eğim"})
 
 
 def test_senaryo_sayisi_ve_idler():
     ids = [s["id"] for s in SENARYOLAR]
-    assert len(ids) == 16 and len(set(ids)) == 16
+    assert len(ids) == len(set(ids)) == 26
+    assert sum(s["grup"] == "gelistirme" for s in SENARYOLAR) == 16
+    assert sum(s["grup"] == "ek" for s in SENARYOLAR) == 10
 
 
 @pytest.mark.parametrize("s", [s for s in SENARYOLAR if s["durum"] == "tamam" and s["id"] != "S07"],

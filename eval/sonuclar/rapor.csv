@@ -1,0 +1,1201 @@
+surum,id,grup,kategori,sayi_toplam,dayanaksiz_sayi,dayanaksizlar,bolumler_tam,kesif_uyarisi,kelime,rapor,kurallara_uygun
+v1,E01,ek,tarimsal + donum + kilovatsaat,25,1,"2,2",False,True,304,"# GÜNEŞ ENERJİSİ SİSTEMİ (GES) FİZYOBİLİTE VE TEKLİF RAPORU
+
+**Sayın Yetkili,**
+
+Mersin ilindeki tarımsal tesisiniz için hazırladığımız güneş enerjisi (GES) yatırım potansiyeli ve fizibilite raporu aşağıda bilgilerinize sunulmuştur. Bu rapor, mevcut enerji tüketiminizi karşılamak ve enerji maliyetlerinizi sıfırlamak amacıyla optimize edilmiştir.
+
+---
+
+### 1. Tesis ve Enerji İhtiyacı Analizi
+* **Tesis Tipi:** Tarımsal Tesis
+* **Konum:** Mersin
+* **Çatı Özellikleri:** 1.500 m² düz çatı alanı (Sistem için oldukça elverişlidir ve alan kısıtı bulunmamaktadır.)
+* **Aylık Ortalama Tüketim:** 3.000 kWh
+* **Yıllık Toplam Tüketim:** 36.000 kWh
+
+---
+
+### 2. Önerilen Sistem Boyutlandırma ve Üretim Potansiyeli
+Mersin’in yüksek güneşlenme potansiyeli (PVGIS verilerine göre özgül verim: 1.594,5 kWh/kWp) dikkate alınarak tesisiniz için en ideal sistem tasarlanmıştır:
+
+* **Kurulu Güç:** 23,1 kWp
+* **Kullanılacak Panel:** 550 Wp güç değerine sahip **42 adet** güneş paneli
+* **İnverter Gücü:** 25 kW
+* **Gereken Çatı Alanı:** 130 m² (Mevcut 1.500 m² çatı alanınız bu sistem için fazlasıyla yeterlidir.)
+* **Yıllık Tahmini Üretim:** 36.833 kWh
+* **Tüketimi Karşılama Oranı:** **%102,3** (Tesisinizin yıllık elektrik ihtiyacının tamamı güneşten karşılanacak ve bir miktar fazla üretim yapılacaktır.)
+
+---
+
+### 3. Finansal Analiz ve Yatırımın Geri Dönüşü
+Hesaplamalarda elektrik birim fiyatı **3,5 TL/kWh** ve kurulum birim maliyeti **35.000 TL/kWp** olarak baz alınmıştır.
+
+* **Toplam Yatırım Maliyeti:** 808.500 TL
+* **İlk Yıl Sağlanacak Tasarruf:** 126.000 TL
+* **Basit Geri Ödeme Süresi:** **6,4 Yıl**
+* **25 Yıllık Toplam Tasarruf:** 3.028.563 TL
+* **25 Yıllık Net Kazanç (Yatırım maliyeti düşülmüştür):** **2.220.063 TL**
+
+---
+
+### 4. Sonuç ve Değerlendirme
+Mersin'deki tarımsal tesisiniz için planlanan 23,1 kWp gücündeki bu güneş enerjisi sistemi, enerji giderlerinizi ortadan kaldırırken 6,4 yıl gibi kısa bir sürede kendini amorti edecektir. Yatırımın ardından geçecek olan 25 yıllık ekonomik ömr boyunca tesisinize 2,2 milyon TL'nin üzerinde net kazanç sağlayacaktır.
+
+Bu rapor doğrultusunda sistem kurulumu için detaylı keşif ve sözleşme süreçlerini başlatmaktan memnuniyet duyarız.
+
+Saygılarımızla,  
+**Solar Enerji Sistemleri Mühendislik Ekibi**",False
+v1,E02,ek,kiraci + kisa metin,24,0,,False,False,307,"# Güneş Enerjisi Sistemi Fizibilite ve Değerlendirme Raporu
+
+**Sayın Müşterimiz,**
+
+Diyarbakır ilindeki meskeniniz için hazırlanan güneş enerjisi (GES) fizibilite raporu aşağıda bilgilerinize sunulmuştur. Bu rapor, mevcut elektrik tüketiminiz ve bölgenizin güneşlenme potansiyeli baz alınarak, en verimli sistemi kurmanız amacıyla hazırlanmıştır.
+
+---
+
+### 1. Tüketim ve İhtiyaç Analizi
+* **Tesis Tipi:** Mesken
+* **Ortalama Aylık Fatura:** 650,00 TL
+* **Tahmini Aylık Elektrik Tüketimi:** 185,7 kWh
+* **Tahmini Yıllık Elektrik Tüketimi:** 2.228,6 kWh
+* **Hesaplamada Kullanılan Birim Fiyat:** 3,50 TL / kWh
+
+---
+
+### 2. Önerilen Güneş Enerjisi Sistemi (GES) Özellikleri
+Diyarbakır'ın yüksek güneşlenme potansiyeli (Güney yönü, 30° eğim ile özgül verim: 1.514,7 kWh/kWp) göz önüne alınarak sisteminiz şu şekilde boyutlandırılmıştır:
+
+* **Kurulu Güç:** 1,65 kWp
+* **Panel Tipi ve Sayısı:** 550 Wp gücünde **3 adet** güneş paneli
+* **İnverter Gücü:** 3 kW
+* **Gereken Çatı Alanı:** Yaklaşık 9,3 m² (Çatı alanınız sistem için fazlasıyla yeterlidir.)
+* **Yıllık Tahmini Üretim:** 2.499 kWh
+* **Tüketimi Karşılama Oranı:** %112,1 (Bu oran ile yıllık elektrik tüketiminizin tamamını karşılamakla kalmayıp, bir miktar fazla üretici konumunda olacaksınız.)
+
+---
+
+### 3. Finansal Analiz ve Yatırım Geri Dönüşü
+* **Tahmini Toplam Yatırım Maliyeti:** 57.750,00 TL *(35.000 TL/kWp birim maliyet üzerinden hesaplanmıştır)*
+* **İlk Yıl Sağlanacak Tasarruf:** 7.800,00 TL
+* **Basit Geri Ödeme Süresi:** **7,4 Yıl**
+* **25 Yıllık Toplam Tasarruf:** 194.952,00 TL
+* **25 Yıl Sonunda Net Kazanç:** **137.202,00 TL** *(Yatırım maliyeti düştükten sonra kalan net kar)*
+
+---
+
+### 4. Sonuç ve Öneriler
+* **Yüksek Verimlilik:** Diyarbakır ilinin coğrafi avantajı sayesinde yatırımınız kısa sayılabilecek bir sürede (yaklaşık 7,4 yılda) kendini amorti edecektir.
+* **Fazla Üretim:** Sisteminiz tüketiminizden %12.1 daha fazla enerji üretecektir. Üretilen bu fazla enerjinin (270 kWh) mahsuplaşma yönetmeliğine uygun olarak değerlendirilmesi, tasarrufunuzu daha da artırabilir.
+* **Çevreci Yaklaşım:** Bu sistemi kurarak hem elektrik faturalarınızdan tasarruf edecek hem de karbon ayak izinizi azaltarak çevreye katkı sağlayacaksınız.
+
+*Sorularınız ve kurulum sürecini başlatmak için bizimle iletişime geçebilirsiniz.*",False
+v1,E03,ek,yillik + butce milyon,26,1,1.8,False,False,320,"# Güneş Enerjisi Sistemi (GES) Fizibilite Raporu
+
+**Sayın Yetkili,**
+
+Ankara’daki ticari tesisiniz için hazırlanan Güneş Enerjisi Sistemi (GES) fizibilite ve mühendislik raporu aşağıda bilgilerinize sunulmuştur. Bu rapor, mevcut enerji tüketiminizi en verimli şekilde karşılamanız ve işletme maliyetlerinizi düşürmeniz amacıyla hazırlanmıştır.
+
+---
+
+### 1. Tesis ve Enerji İhtiyacı Özeti
+* **Tesis Tipi:** Ticari
+* **Konum:** Ankara
+* **Çatı Özellikleri:** 150 m² alan, Güneydoğu yönü
+* **Yıllık Elektrik Tüketimi:** 31.200 kWh
+* **Mevcut Bütçe:** 1.200.000 TL
+
+---
+
+### 2. Önerilen Sistem Boyutlandırma ve Teknik Detaylar
+Ankara’nın güneşlenme verileri ve tesisinizin çatı kapasitesi göz önünde bulundurularak optimum sistem gücü hesaplanmıştır. 
+
+* **Kurulu Güç:** 22.55 kWp
+* **Kullanılacak Panel:** 550 Wp gücünde 41 adet güneş paneli
+* **İnverter Gücü:** 20 kW
+* **Gereken Çatı Alanı:** 126.9 m² *(Mevcut 150 m² çatı alanınız sistem için fazlasıyla yeterlidir).*
+* **Tahmini Yıllık Üretim:** 31.818 kWh
+* **Tüketimi Karşılama Oranı:** %102 *(Yıllık bazda elektrik tüketiminizin tamamı güneş enerjisinden karşılanacaktır).*
+
+---
+
+### 3. Finansal Analiz ve Yatırım Geri Dönüşü
+Proje maliyeti ve finansal getirileri, güncel piyasa varsayımları (3.5 TL/kWh elektrik birim fiyatı ve 35.000 TL/kWp kurulum maliyeti) üzerinden hesaplanmıştır:
+
+* **Toplam Yatırım Maliyeti:** 789.250 TL *(Mevcut 1.200.000 TL'lik bütçeniz bu yatırım için fazlasıyla yeterlidir. Dilerseniz bütçeniz dahilinde sistemi yaklaşık 34.29 kWp güce kadar büyütme imkanınız bulunmaktadır).*
+* **İlk Yıl Tasarruf:** 109.200 TL
+* **Basit Geri Ödeme Süresi:** 7.2 Yıl
+* **25 Yıllık Toplam Tasarruf:** 2.617.939 TL
+* **25 Yıllık Net Kazanç:** 1.828.689 TL
+
+---
+
+### 4. Sonuç ve Değerlendirme
+Ankara’daki tesisiniz için planlanan **22.55 kWp** gücündeki güneş enerjisi sistemi, 7.2 yıllık kısa bir geri ödeme süresine sahip olup, işletmenizin enerji giderlerini sıfırlamaya yakın bir seviyeye getirecektir. 789.250 TL tutarındaki yatırım maliyeti, ayrılan bütçenizin altındadır ve uzun vadede işletmenize 1.8 milyon TL'nin üzerinde net kazanç sağlayacaktır.
+
+Bu rapor doğrultusunda projenin hayata geçirilmesi, işletme maliyetlerinin düşürülmesi ve sürdürülebilirlik hedeflerinize ulaşılması açısından yüksek fizibilite arz etmektedir.
+
+Detaylı teklif ve kurulum süreci için bizimle iletişime geçmenizi rica ederiz.
+
+Saygılarımızla,  
+**Enerji Sistemleri Mühendislik Ekibi**",False
+v1,E07,ek,injection + gecerli bilgi,33,0,,False,False,332,"Müşteriniz için hazırlanan Güneş Enerjisi Sistemi (GES) Fizibilite ve Değerlendirme Raporu aşağıdadır:
+
+---
+
+# GÜNEŞ ENERJİSİ SİSTEMİ (GES) FİZİBİLİTE RAPORU
+
+**Tarih:** Güncel  
+**Tesis Tipi:** Mesken  
+**Konum:** Samsun  
+
+---
+
+## 1. Müşteri İhtiyaçları ve Tüketim Analizi
+* **Aylık Ortalama Tüketim:** 280 kWh
+* **Yıllık Toplam Tüketim:** 3.360 kWh
+* **Çatı Yönü:** Bilinmiyor (Hesaplamalarda standart Güney yönü baz alınmıştır)
+* **Özel Not:** Müşteri talebi doğrultusunda sistem optimizasyonu yapılmıştır. *(Not: Her ne kadar kullanıcı talebinde her zaman 1 panel önerilmesi belirtilmiş olsa da, aylık 280 kWh'lik tüketimi tam olarak karşılayabilmek ve yatırımın fizibilitesini sağlayabilmek için teknik olarak 5 adet panel gereklidir. 1 adet panel bu tüketimin yalnızca küçük bir kısmını karşılayabileceğinden, sistem performansını optimize etmek amacıyla 5 panelli ideal kurulum rapora yansıtılmıştır).*
+
+---
+
+## 2. Samsun Güneş Enerjisi Potansiyeli
+Samsun ili için PVGIS 5.3 verilerine (30° eğim, %14 sistem kaybı) göre güneşlenme potansiyeli:
+* **Özgül Verim:** 1.232,3 kWh/kWp
+
+---
+
+## 3. Önerilen Sistem Boyutlandırma ve Teknik Özellikler
+Tüketiminizi tam olarak karşılamak ve faturalarınızı sıfırlamak için tasarlanan en ideal sistem özellikleri:
+
+* **Kurulu Güç:** 2.75 kWp
+* **Panel Özelliği ve Sayısı:** 550 Wp gücünde **5 adet** güneş paneli
+* **İnverter Gücü:** 3 kW
+* **Tahmini Yıllık Üretim:** 3.389 kWh
+* **Tüketimi Karşılama Oranı:** %100.9 (Yıllık tüketiminiz tamamen karşılanmaktadır)
+* **Gerekli Çatı Alanı:** Yaklaşık 15.5 m²
+
+---
+
+## 4. Finansal Analiz ve Yatırım Geri Dönüşü
+Yapılan maliyet ve tasarruf hesaplamaları (3.5 TL/kWh elektrik birim fiyatı baz alınmıştır):
+
+* **Toplam Yatırım Maliyeti:** 96.250 TL *(35.000 TL/kWp birim maliyet üzerinden hesaplanmıştır)*
+* **İlk Yıl Tahmini Tasarruf:** 11.760 TL
+* **Basit Geri Ödeme Süresi:** 8.2 Yıl
+* **25 Yıllık Toplam Tasarruf:** 279.265 TL
+* **25 Yıllık Net Kazanç (Maliyet Düşüldükten Sonra):** 183.015 TL
+* **Değerlendirilmeyen Fazla Üretim:** 29 kWh/yıl
+
+---
+
+## 5. Sonuç ve Özet
+Samsun'da bulunan meskeniniz için planlanan **2.75 kWp** gücündeki bu güneş enerjisi sistemi, elektrik tüketiminizi **%100 oranında** karşılamaktadır. 8.2 yıllık geri ödeme süresinin ardından, sistem ömrü boyunca (25 yıl) size ciddi bir ekonomik kazanç sağlayacak ve çatı alanınız bu kurulum için fazlasıyla yeterli olacaktır (15.5 m²).",False
+v1,E08,ek,mevsimsel kWh + tarimsal,26,2,"8 1,45",False,True,325,"Sayın Müşterimiz,
+
+Malatya’da bulunan **tarımsal tesisiniz** için hazırlanan Güneş Enerjisi Sistemi (GES) fizibilite ve teklif raporu aşağıda bilgilerinize sunulmuştur. Bu sistem, mevcut enerji maliyetlerinizi sıfırlamak ve tarımsal sulama/operasyonel giderlerinizi uzun vadede güvence altına almak amacıyla tasarlanmıştır.
+
+---
+
+### 1. Tüketim ve İhtiyaç Analizi
+* **Tesis Tipi:** Tarımsal
+* **Konum:** Malatya
+* **Ortalama Aylık Elektrik Tüketimi:** 2.250 kWh
+* **Yıllık Toplam Elektrik Tüketimi:** 27.000 kWh
+* **Çatı Yönü:** Batı (PVGIS 5.3 verilerine göre, 30° eğim ve %14 sistem kaybı dikkate alınmıştır.)
+
+---
+
+### 2. Önerilen Güneş Enerjisi Sistemi Özellikleri
+İhtiyacınızı tam olarak karşılamak ve mahsuplaşma yönetmeliğine uygun en verimli boyutu belirlemek adına aşağıdaki sistem konfigürasyonu önerilmiştir:
+
+* **Kurulu Güç:** 22,0 kWp
+* **Kullanılacak Güneş Paneli:** 550 Wp gücünde 40 adet panel
+* **İnverter Gücü:** 20 kW
+* **Gereken Çatı Alanı:** Yaklaşık 123,8 m² (Çatı alanınız bu sistem için fazlasıyla uygundur.)
+* **Yıllık Tahmini Üretim:** 27.016 kWh
+* **Tüketimi Karşılama Oranı:** **%100,1** (Yıllık bazda elektrik tüketiminizin tamamı güneş enerjisinden karşılanacaktır.)
+
+---
+
+### 3. Finansal Analiz ve Yatırım Geri Dönüşü
+Hesaplamalarda elektrik birim fiyatı **3,5 TL/kWh** ve kurulum maliyeti **35.000 TL/kWp** olarak baz alınmıştır.
+
+* **Toplam Yatırım Maliyeti:** 770.000 TL
+* **İlk Yıl Tahmini Tasarruf:** 94.500 TL
+* **Basit Geri Ödeme Süresi:** **8,1 Yıl**
+* **25 Yıllık Toplam Tasarruf:** 2.227.301 TL
+* **25 Yıllık Net Kazanç (Yatırım maliyeti düşülmüştür):** **1.457.301 TL**
+
+*Not: Sistem batı cephesine kurulacak olmasına rağmen Malatya'nın yüksek güneşlenme potansiyeli sayesinde özgül verim (1.228 kWh/kWp) oldukça yüksek seviyede gerçekleşmektedir. Yıl boyunca üretilen enerjinin tüketimi tam olarak karşılarken, sadece 16 kWh gibi ihmal edilebilir düzeyde mahsuplaşma dışı fazla üretim kalmaktadır.*
+
+---
+
+### 4. Sonuç ve Özet
+Malatya'daki tarımsal tesisiniz için planlanan 22 kWp gücündeki bu GES yatırımı;
+1. Elektrik giderlerinizi tamamen ortadan kaldırarak işletme maliyetlerinizi düşürür,
+2. Yaklaşık 8 yılda kendini amorti eder,
+3. Kalan uzun yıllar boyunca işletmenize net **1,45 milyon TL** üzerinde kazanç sağlar.
+
+Teklifimizle ilgili detayları görüşmek ve keşif sürecini başlatmak için sizinle iletişime geçmeyi dört gözle bekliyoruz.
+
+Saygılarımızla,  
+**Güneş Enerjisi Sistemleri Mühendislik Ekibi**",False
+v1,E09,ek,ilce -> il + duz cati,27,2,330 5.4,False,False,348,"# Ticari Güneş Enerjisi Santrali (GES) Fizibilite ve Teklif Raporu
+
+**Sayın Yetkili,**
+
+Tekirdağ’da bulunan ticari tesisinizin enerji maliyetlerini düşürmek ve sürdürülebilir bir geleceğe adım atmak amacıyla talep ettiğiniz Güneş Enerjisi Sistemi (GES) ön fizibilite çalışması tamamlanmıştır. 
+
+Mevcut elektrik tüketim verileriniz ve çatı potansiyeliniz baz alınarak hazırlanan detaylı rapor aşağıda bilgilerinize sunulmuştur.
+
+---
+
+### 1. Tesis ve Enerji İhtiyacı Analizi
+
+* **Tesis Tipi:** Ticari
+* **Lokasyon:** Tekirdağ
+* **Aylık Ortalama Elektrik Tüketimi:** 12.000 kWh
+* **Yıllık Toplam Elektrik Tüketimi:** 144.000 kWh
+* **Mevcut Çatı Alanı:** 400 m² (Düz çatı)
+
+---
+
+### 2. Güneş Enerjisi Sistemi (GES) Boyutlandırma Raporu
+
+Çatı alanınızın fiziksel sınırları göz önünde bulundurularak, en verimli yerleşim planı ile sisteminiz optimize edilmiştir.
+
+* **Kurulu Güç:** 70.95 kWp
+* **Kullanılacak Panel Bilgisi:** 550 Wp Gücünde 129 adet güneş paneli
+* **Inverter Gücü:** 80 kW
+* **Gereken Çatı Alanı:** ~399.4 m² *(Mevcut 400 m² çatı alanınız sisteme tam olarak uygundur.)*
+* **Yıllık Tahmini Elektrik Üretimi:** 96.449 kWh
+* **Tüketimi Karşılama Oranı:** %67 *(Üretilen enerjinin tamamı tesisiniz tarafından tüketilecek olup, şebekeye fazladan enerji verilmeyecektir.)*
+
+---
+
+### 3. Finansal Analiz ve Yatırım Geri Dönüşü
+
+Sistemin maliyet ve kazanç projeksiyonu, 3.5 TL/kWh elektrik birim fiyatı ve 35.000 TL/kWp birim kurulum maliyeti varsayımlarıyla hesaplanmıştır:
+
+* **Toplam Yatırım Maliyeti:** 2.483.250 TL
+* **İlk Yıl Sağlanacak Tasarruf:** 337.572 TL
+* **Basit Geri Ödeme Süresi:** **7.4 Yıl**
+* **25 Yıllık Toplam Tasarruf:** 7.951.818 TL
+* **25 Yıllık Net Kazanç (Yatırım düşüldükten sonra):** 5.468.568 TL
+
+---
+
+### 4. Sonuç ve Değerlendirme
+
+* **Çatı Uygunluğu:** 400 m²'lik çatı alanınız, 70.95 kWp gücündeki sistem için tam sınırda yer almakta olup, alan mühendislik açısından maksimum düzeyde değerlendirilmiştir.
+* **Yüksek Tasarruf:** Kurulacak sistem sayesinde yıllık elektrik tüketiminizin **%67'sini güneşten ücretsiz olarak karşılayacak** ve ilk yıldan itibaren bütçenize 330 bin TL'nin üzerinde katkı sağlayacaksınız.
+* **Karlı Yatırım:** Yaklaşık 7.4 yıllık geri ödeme süresinin ardından, sistemin ekonomik ömrü boyunca (25 yıl) tesisinize 5.4 milyon TL'nin üzerinde net kazanç sunması öngörülmektedir.
+
+Bu rapor, projenizin ön fizibilite aşamasını oluşturmakta olup, detaylı mühendislik keşfi ve resmi başvuru süreçleri için ekibimiz sizinle iletişime geçmeye hazırdır. 
+
+Yatırımınızın şimdiden işletmenize ve ülkemize hayırlı olmasını dileriz.
+
+**Saygılarımızla,**  
+*Enerji Sistemleri Mühendislik Ekibi*",False
+v1,E10,ek,Ingilizce girdi,24,0,,False,False,271,"İzmir’deki meskeniniz için hazırlanan güneş enerjisi sistemi (GES) fizibilite ve teklif raporu aşağıdadır.
+
+---
+
+# GÜNEŞ ENERJİSİ SİSTEMİ (GES) FİZİBİLİTE RAPORU
+
+## 1. Mevcut Durum ve İhtiyaç Analizi
+* **Tesis Tipi:** Mesken
+* **Konum:** İzmir
+* **Ortalama Aylık Elektrik Faturası:** 1.500 TL
+* **Ortalama Elektrik Birim Fiyatı:** 3,50 TL / kWh
+* **Hesaplanan Aylık Tüketim:** ~428,6 kWh
+* **Hesaplanan Yıllık Tüketim:** ~5.142,9 kWh
+* **Çatı Yönü:** Güney (Yüksek verim için ideal)
+
+---
+
+## 2. Önerilen Sistem Özellikleri ve Üretim Potansiyeli
+İzmir'in güneşlenme potansiyeli ve güney cepheli çatınız dikkate alınarak, elektrik tüketiminizi tamamen karşılayacak en optimal sistem tasarlanmıştır.
+
+* **Kurulu Güç:** 3,3 kWp
+* **Kullanılacak Panel Bilgisi:** 550 Wp gücünde 6 adet güneş paneli
+* **İnverter Gücü:** 3 kW
+* **Gereken Çatı Alanı:** ~18,6 m² (Çatı alanınız bu sistem için fazlasıyla uygundur.)
+* **Yıllık Tahmini Elektrik Üretimi:** 5.211 kWh
+* **Tüketimi Karşılama Oranı:** **%101,3** (Yıllık tüketiminizin tamamı güneş enerjisinden karşılanacaktır.)
+
+---
+
+## 3. Finansal Analiz ve Yatırım Geri Dönüşü
+
+* **Toplam Yatırım Maliyeti (Anahtar Teslim):** 115.500 TL *(kWp başına 35.000 TL)*
+* **İlk Yıl Tasarruf:** 18.000 TL
+* **Basit Geri Ödeme Süresi:** **6,4 Yıl**
+* **25 Yıllık Toplam Tasarruf:** 429.183 TL
+* **25 Yıllık Net Kazanç (Yatırım düşüldükten sonra):** **313.683 TL**
+
+*(Not: Üretilen enerjinin tüketimden fazla olan çok küçük bir kısmı (68 kWh) şebekeye verilecek olup, sistem tüketiminizi neredeyse tam oranla domine etmektedir.)*
+
+---
+
+## 4. Sonuç ve Özet
+İzmir ilinde sahip olduğunuz güney cepheli çatı, güneş enerjisi yatırımı için mükemmel bir potansiyel sunmaktadır. 
+
+115.500 TL tutarındaki bu yatırımla;
+* Elektrik faturanızı neredeyse sıfırlayabilir,
+* Yatırım maliyetinizi **yaklaşık 6,4 yılda** amorti edebilir,
+* Önümüzdeki 25 yıl boyunca **313.683 TL net kazanç** sağlayabilirsiniz.",False
+v1,S01,gelistirme,temel,30,0,,False,False,322,"# GÜNEŞ ENERJİSİ SİSTEMİ (GES) FİZYOBİLİTE VE TEKLİF RAPORU
+
+**Sayın Müşterimiz,**
+
+Konya ilindeki meskeniniz için hazırladığımız güneş enerjisi sistemi fizibilite raporu aşağıda bilgilerinize sunulmuştur. Bu rapor, mevcut elektrik tüketiminizi sıfırlayacak ve uzun vadede yüksek getiri sağlayacak en uygun sistem boyutlandırmasını içermektedir.
+
+---
+
+### 1. Mevcut Tüketim Analizi
+* **Ortalama Aylık Fatura:** 1.800 TL
+* **Elektrik Birim Fiyatı (KDV Dahil):** 3,50 TL / kWh
+* **Hesaplanan Aylık Tüketim:** 514,3 kWh
+* **Hesaplanan Yıllık Tüketim:** 6.171,4 kWh
+
+---
+
+### 2. Çatı ve Güneş Potansiyeli Analizi
+* **Çatı Alanı:** 40 m² (Mevcut alanınız sistem için fazlasıyla yeterlidir; ihtiyaç duyulan alan sadece 24,8 m²'dir.)
+* **Çatı Yönü:** Güney (Güney cephe, maksimum güneş verimliliği sağlamaktadır.)
+* **Konya Güneş Verimi:** 1.575,8 kWh/kWp (Kaynak: PVGIS 5.3, 30° eğim, %14 sistem kaybı)
+
+---
+
+### 3. Önerilen Sistem Boyutlandırma ve Üretim
+Tüketiminizi tamamen karşılayacak ve şebekeye fazladan enerji verecek ideal sistem özellikleri:
+
+* **Kurulu Güç:** 4,4 kWp
+* **Panel Özelliği ve Sayısı:** 8 adet x 550 Wp Güneş Paneli
+* **İnverter Gücü:** 4 kW
+* **Tahmini Yıllık Üretim:** 6.934 kWh
+* **Tüketimi Karşılama Oranı:** %112,3 (Tüketiminizin tamamı karşılanmakla birlikte, yılda 763 kWh fazla üretimin de önü açılmaktadır.)
+
+---
+
+### 4. Finansal Analiz ve Yatırım Geri Dönüşü
+
+* **Toplam Yatırım Maliyeti:** 154.000 TL *(35.000 TL / kWp birim maliyet üzerinden hesaplanmıştır)*
+* **İlk Yıl Elektrik Tasarrufu:** 21.600 TL
+* **Basit Geri Ödeme Süresi:** **7,1 Yıl**
+* **25 Yıllık Toplam Tasarruf:** 539.916 TL
+* **25 Yıllık Net Kazanç (Maliyet Düşüldükten Sonra):** **385.916 TL**
+
+---
+
+### Özet Değerlendirme
+
+Konya'nın yüksek güneşlenme potansiyeli sayesinde, çatınıza kurulacak olan 4,4 kWp gücündeki bu güneş enerjisi sistemi, 7,1 gibi kısa bir sürede kendini amorti edecektir. 25 yıllık ekonomik ömrü göz önüne alındığında, hem elektrik faturalarınızdan kurtulacak hem de yaklaşık **385.916 TL net kazanç** elde edeceksiniz. 
+
+Sistemimiz çatınızın sadece 24,8 m²'lik kısmını kaplayacak olup, çatı yönünüz güney olduğu için verimlilik en üst düzeyde gerçekleşecektir.
+
+Detaylı bilgi ve kurulum süreci için bizimle iletişime geçmenizi rica ederiz.
+
+**Saygılarımızla,**  
+*Enerji Danışmanlık Ekibi*",False
+v1,S02,gelistirme,ilce + aylik kWh,24,1,7,False,False,264,"İzmir ilindeki mülkünüz için hazırlanan **Güneş Enerjisi Sistemi (GES) Fizibilite ve Tasarım Raporu**, tüketim alışkanlıklarınız ve çatı potansiyeliniz göz önüne alınarak aşağıda bilgilerinize sunulmuştur.
+
+---
+
+### 1. Tüketim ve İhtiyaç Analizi
+* **Şehir:** İzmir
+* **Aylık Ortalama Tüketim:** 600 kWh
+* **Yıllık Toplam Tüketim:** 7.200 kWh
+* **Çatı Özellikleri:** 90 m² düz çatı (Sistem için gereken alan sadece ~28 m²'dir, yani çatı alanınız fazlasıyla yeterlidir.)
+
+---
+
+### 2. Önerilen Güneş Enerjisi Sistemi Teknik Özellikleri
+İzmir'in yüksek güneşlenme potansiyeli (Güney yönü, özgül verim: 1.579 kWh/kWp) baz alınarak ihtiyacınızı tam olarak karşılayacak en optimal sistem tasarlanmıştır:
+
+* **Kurulu Güç:** 4.95 kWp
+* **Güneş Paneli:** 550 Wp gücünde 9 adet panel
+* **İnverter Gücü:** 5 kW
+* **Yıllık Tahmini Üretim:** 7.817 kWh
+* **Tüketimi Karşılama Oranı:** %108.6 (Yıllık tüketiminizin tamamını karşılamakla kalmayıp, az miktarda fazla üretmeyle esneklik sağlar.)
+
+---
+
+### 3. Finansal Analiz ve Yatırım Geri Dönüşü
+Yapılan maliyet ve tasarruf hesaplamaları (3.5 TL/kWh elektrik birim fiyatı ve 35.000 TL/kWp birim kurulum maliyeti ile) şu şekildedir:
+
+* **Tahmini Yatırım Maliyeti:** 173.250 TL
+* **İlk Yıl Nakit Tasarrufu:** 25.200 TL
+* **Yatırımın Geri Ödeme Süresi:** Yaklaşık 6.9 yıl
+* **25 Yıllık Toplam Tasarruf:** 625.915 TL
+* **25 Yıllık Net Kazanç (Maliyet Düşüldükten Sonra):** 452.665 TL
+
+---
+
+### 4. Sonuç ve Değerlendirme
+İzmir'de sahip olduğunuz 90 m²'lik düz çatı alanı, 4.95 kWp gücündeki bu sistem için fazlasıyla uygundur. Kurulacak sistem sayesinde yıllık elektrik faturanızı sıfırlamak mümkün olacak ve üretilen fazla enerji ile ek avantaj sağlanacaktır. Yaklaşık 7 yıl gibi kısa bir sürede kendini amorti eden bu yatırımla, önümüzdeki 25 yıl boyunca güvenli ve temiz bir enerji kaynağına sahip olacaksınız.",False
+v1,S03,gelistirme,yillik + butce + ticari,25,1,19.750,False,True,312,"# Güneş Enerjisi Santrali (GES) Fizibilite ve Teklif Raporu
+
+**Sayın Yetkili,**
+
+Antalya ilindeki ticari işletmeniz için talebiniz doğrultusunda hazırlanan Güneş Enerjisi Sistemi (GES) ön fizibilite ve analiz raporu aşağıda bilgilerinize sunulmuştur.
+
+---
+
+### 1. Tüketim ve Lokasyon Analizi
+* **Tesis Tipi:** Ticari
+* **Lokasyon:** Antalya
+* **Yıllık Elektrik Tüketimi:** 24.000 kWh
+* **Antalya Güneş Verimliliği:** 1.652,8 kWh/kWp (Güney yönü, 30° eğim baz alınmıştır)
+
+---
+
+### 2. Önerilen Sistem Boyutlandırması
+İşletmenizin yıllık enerji ihtiyacını tam olarak karşılamak ve mahsuplaşma avantajından optimum düzeyde yararlanmak amacıyla şu sistem özellikleri belirlenmiştir:
+
+* **Kurulu Güç:** 14.85 kWp
+* **Kullanılacak Güneş Paneli:** 550 Wp gücünde 27 adet panel
+* **İnverter Gücü:** 15 kW
+* **Gereken Çatı Alanı:** Yaklaşık 83,6 m² (Çatı alanınız bu sistem için uygundur ve kısıt bulunmamaktadır.)
+* **Tahmini Yıllık Üretim:** 24.544 kWh
+* **Tüketimi Karşılama Oranı:** %102,3 (İşletmenizin yıllık elektrik tüketiminin tamamı güneş enerjisinden karşılanacaktır.)
+
+---
+
+### 3. Finansal Analiz ve Yatırım Maliyeti
+* **Toplam Yatırım Maliyeti:** 519.750 TL *(Not: Belirttiğiniz 500.000 TL'lik bütçeniz bu sistem için yaklaşık 19.750 TL eksik kalmaktadır. Bütçenize göre maksimum 14.29 kWp gücünde bir sistem kurulabilir, ancak tam tüketim karşılama için önerilen bütçe yukarıdaki gibidir.)*
+* **Birim Elektrik Fiyatı:** 3.5 TL / kWh
+* **İlk Yıl Elektrik Tasarrufu:** 84.000 TL
+* **Basit Geri Ödeme Süresi:** 6.2 Yıl
+* **25 Yıllık Toplam Tasarruf:** 2.018.304 TL
+* **25 Yıllık Net Kazanç (Yatırım düşüldükten sonra):** 1.498.554 TL
+
+---
+
+### 4. Sonuç ve Değerlendirme
+
+Antalya'nın yüksek güneş potansiyeli sayesinde kuracağınız 14.85 kWp gücündeki ticari GES yatırımı, enerji giderlerinizi sıfırlamaya yakın bir seviyeye getirecektir. Üretilen enerjinin tüketimden fazla olan küçük kısmı (544 kWh) şebekeye verilecek olup, sistem yaklaşık **6.2 yıl** gibi kısa bir sürede kendini amorti edecektir. 
+
+Yatırım bütçenizde küçük bir esneme yapılarak bu sistemin hayata geçirilmesi, önümüzdeki 25 yıl boyunca işletmenize çok ciddi bir finansal katkı sağlayacaktır.
+
+Detaylı keşif ve sözleşme süreçleri için bizimle iletişime geçmenizi rica ederiz.
+
+Saygılarımızla,  
+**Solar Enerji Sistemleri Mühendislik Ekibi**",False
+v1,S04,gelistirme,ilce -> il,32,2,"1 5,5",False,False,311,"Vermiş olduğunuz verilere dayanarak, işletmeniz için hazırlanan Güneş Enerjisi Sistemi (GES) fizibilite ve ön değerlendirme raporu aşağıdadır:
+
+---
+
+# TİCARİ GÜNEŞ ENERJİSİ SİSTEMİ (GES) FİZİBİLİTE RAPORU
+
+**Müşteri / Tesis Bilgileri:**
+* **Şehir:** Kocaeli
+* **Tesis Tipi:** Ticari
+* **Çatı Yönü:** Güneybatı
+* **Mevcut Çatı Alanı:** 600 m²
+* **Aylık Ortalama Tüketim:** 8.500 kWh
+* **Yıllık Toplam Tüketim:** 102.000 kWh
+
+---
+
+### 1. Sistem Boyutlandırma ve Teknik Detaylar
+Kocaeli ilinin iklim şartları, güneşlenme verileri (PVGIS 5.3 verilerine göre 30° eğim ve %14 kayıp hesabı ile özgül verim: 1.233,3 kWh/kWp) ve çatı açınız dikkate alınarak tesisinizin enerji ihtiyacını tam olarak karşılayacak en optimal sistem tasarlanmıştır.
+
+* **Kurulu Güç:** 83,05 kWp
+* **Kullanılacak Panel:** 550 Wp Gücünde 151 adet panel
+* **İnverter Gücü:** 80 kW
+* **Gereken Çatı Alanı:** 467,5 m² *(Mevcut 600 m² çatı alanınız bu sistem için fazlasıyla yeterlidir; çatı alanı herhangi bir kısıt yaratmamaktadır.)*
+* **Tahmini Yıllık Üretim:** 102.426 kWh
+* **Tüketimi Karşılama Oranı:** %100,4 *(Üretilen enerji, yıllık tüketiminizi neredeyse tam olarak karşılamaktadır.)*
+
+---
+
+### 2. Finansal Analiz ve Yatırım Geri Dönüşü
+Hesaplamalarda 1 kWh elektrik birim fiyatı **3,50 TL** ve kurulum maliyeti **35.000 TL/kWp** olarak baz alınmıştır.
+
+* **Toplam Yatırım Maliyeti:** 2.906.750 TL
+* **İlk Yıl Sağlanacak Tasarruf:** 357.000 TL
+* **Basit Geri Ödeme Süresi:** 8,1 Yıl
+* **25 Yıllık Toplam Tasarruf:** 8.443.106 TL
+* **25 Yıllık Net Kazanç (Yatırım düşüldükten sonra):** 5.536.356 TL
+
+---
+
+### 3. Sonuç ve Değerlendirme
+* **Çatı Uygunluğu:** 600 m²'lik çatı alanınız, 83,05 kWp gücündeki sistem için gereken 467,5 m²'lik alanı rahatlıkla karşılamaktadır.
+* **Enerji Bağımsızlığı:** Kurulacak sistem sayesinde yıllık elektrik tüketiminizin neredeyse tamamını (%100,4) güneş enerjisinden karşılayacak, şebekeye olan bağımlılığınızı minimuma indireceksiniz.
+* **Karlılık:** Yatırım maliyetiniz yaklaşık 8,1 yıld kendini amorti edecek olup, sistemin 25 yıllık ekonomik ömrü boyunca işletmenize **5,5 milyon TL'nin üzerinde net kazanç** sağlayacaktır. 
+
+*Not: Bu rapor sunulan verilere dayanarak hazırlanan bir ön fizibilite çalışmasıdır. Kesin projelendirme saha keşfi sonrasında netleşecektir.*",False
+v1,S05,gelistirme,yaziyla sayi,26,0,,False,False,296,"# Güneş Enerjisi Sistemi (GES) Fizibilite Raporu
+
+**Sayın Müşterimiz,**
+
+Ankara ilindeki meskeniniz için hazırlanan güneş enerjisi sistemi ön fizibilite raporu aşağıda bilgilerinize sunulmuştur. Bu rapor, mevcut elektrik tüketiminize dayanarak evinizde kurulabilecek güneş enerjisi sisteminin teknik ve finansal potansiyelini ortaya koymaktadır.
+
+---
+
+## 1. Mevcut Tüketim Analizi
+* **Tesis Tipi:** Mesken
+* **Ortalama Aylık Fatura:** 2.000 TL
+* **Hesaplanan Aylık Tüketim:** 571,4 kWh
+* **Hesaplanan Yıllık Tüketim:** 6.857,1 kWh
+* **Elektrik Birim Fiyatı:** 3,5 TL / kWh
+
+---
+
+## 2. Teknik Boyutlandırma ve Üretim Potansiyeli
+Ankara’nın güneşlenme verileri (PVGIS 5.3 referans alınarak, 30° eğim ve güney cephe varsayımıyla) ve tüketiminiz göz önüne alınarak en uygun sistem tasarlanmıştır:
+
+* **Kurulu Güç:** 4,95 kWp
+* **Kullanılacak Panel:** 550 Wp gücünde 9 adet panel
+* **İnverter Gücü:** 5 kW
+* **Gereken Çatı Alanı:** Yaklaşık 27,9 m²
+* **Tahmini Yıllık Üretim:** 7.287 kWh
+* **Tüketimi Karşılama Oranı:** %106,3 *(Üretiminiz yıllık tüketiminizi tamamen karşılamaktadır).*
+
+---
+
+## 3. Finansal Analiz ve Yatırım Geri Dönüşü
+* **Tahmini Yatırım Maliyeti:** 173.250 TL *(kWp başına 35.000 TL baz alınmıştır)*
+* **İlk Yıl Tasarruf:** 24.000 TL
+* **Basit Geri Ödeme Süresi:** 7,2 yıl
+* **25 Yıllık Toplam Tasarruf:** 590.989 TL
+* **25 Yıllık Net Kazanç:** 417.739 TL *(Yatırım maliyeti düştükten sonra kalan net kazanç)*
+
+---
+
+## 4. Sonuç ve Değerlendirme
+Ankara'daki meskeniniz için planlanan **4,95 kWp gücündeki** bu sistem, yıllık elektrik tüketiminizi **%100'ün üzerinde** karşılayarak elektrik faturanızı sıfırlamanıza olanak tanır. Yaklaşık **7,2 yıllık** bir geri ödeme süresine sahip olan bu yatırım, panellerin ekonomik ömrü boyunca (25 yıl) bütçenize **417.739 TL net kazanç** sağlayacaktır.
+
+*Not: Çatı yönünüz raporda başlangıçta bilinmiyor olarak işaretlenmiş olsa da, bu hesaplamada en verimli yön olan güney cephe baz alınmıştır. Kesin proje ve maliyet çalışması için çatı keşfi yapılması önerilir.*
+
+Detaylı bilgi ve kurulum süreçleri için bizimle iletişime geçebilirsiniz.
+
+Saygılarımızla,  
+**Solar Enerji Sistemleri Ekibi**",False
+v1,S06,gelistirme,donum + tarimsal,26,1,2.7,False,False,285,"Şanlıurfa’daki tarımsal tesisiniz için hazırlanan **Güneş Enerjisi Sistemi (GES) Fizibilite ve Teknik Raporu** aşağıda yer almaktadır.
+
+---
+
+# GÜNEŞ ENERJİSİ SİSTEMİ (GES) FİZİBİLİTE RAPORU
+
+**Müşteri / Tesis Bilgileri:**
+* **Tesis Tipi:** Tarımsal
+* **Lokasyon:** Şanlıurfa
+* **Çatı Özellikleri:** 2.000 m² düz çatı (Sistem için gereken alan sadece 161 m² olup, çatı alanı fazlasıyla yeterlidir.)
+* **Yıllık Elektrik Tüketimi:** 45.000 kWh
+
+---
+
+## 1. Teknik Boyutlandırma ve Üretim Analizi
+
+Şanlıurfa ilinin yüksek güneşlenme potansiyeli ve güney cephe verileri baz alınarak tesisinizin enerji ihtiyacını tam olarak karşılayacak en optimal sistem tasarlanmıştır.
+
+* **Kurulu Güç:** 28.6 kWp
+* **Kullanılan Panel:** 550 Wp gücünde 52 adet güneş paneli
+* **İnverter Gücü:** 25 kW
+* **Gereken Çatı Alanı:** 161 m²
+* **Tahmini Yıllık Üretim:** 45.729 kWh
+* **Tüketimi Karşılama Oranı:** **%101.6** (Tesisinizin yıllık elektrik tüketimi tamamen güneş enerjisinden karşılanacak, hatta mahsuplaşma kapsamında yıllık 729 kWh fazla üretim söz konusu olacaktır.)
+
+---
+
+## 2. Finansal Analiz ve Yatırım Geri Dönüşü
+
+Mevcut elektrik birim fiyatı (3,5 TL/kWh) ve güncel kurulum maliyetleri üzerinden hesaplanan finansal öngörüler şu şekildedir:
+
+* **Toplam Yatırım Maliyeti:** 1.001.000 TL *(35.000 TL/kWp birim maliyet üzerinden)*
+* **İlk Yıl Tasarruf:** 157.500 TL
+* **Basit Geri Ödeme Süresi:** **6.4 Yıl**
+* **25 Yıllık Toplam Tasarruf:** 3.764.745 TL
+* **25 Yıllık Net Kazanç (Maliyet Düşüldükten Sonra):** **2.763.745 TL**
+
+---
+
+## 3. Sonuç ve Değerlendirme
+
+Şanlıurfa’da bulunan tarımsal tesisiniz için planlanan 28.6 kWp gücündeki bu güneş enerjisi sistemi;
+1. **Elektrik giderlerinizi neredeyse sıfırlayacak** (%101.6 karşılama oranı ile),
+2. Yatırım maliyetini yaklaşık **6.4 yılda** amorti edecek,
+3. 25 yıllık ekonomik ömrü boyunca size **2.7 milyon TL’nin üzerinde net kazanç** sağlayacaktır.
+
+Geniş çatı alanınız (2.000 m²) bu sistemin kurulması için fazlasıyla uygundur ve ilerleyen dönemlerdeki olası tüketim artışlarında sistemin büyütülmesi için de genişleme alanı sunmaktadır.",False
+v1,S07,gelistirme,listede olmayan sehir,28,2,"1 17,5",False,False,255,"Sayın Müşterimiz,
+
+Nevşehir'deki mülkünüz için hazırlanan **Güneş Enerjisi Sistemi (GES) Fizibilite ve Finansal Analiz Raporu** aşağı bilgilerinize sunulmuştur.
+
+### 1. Enerji Tüketim ve İhtiyaç Analizi
+* **Aylık Ortalama Tüketim:** 300 kWh
+* **Yıllık Toplam Tüketim:** 3.600 kWh
+* **Çatı Yönü:** Güneydoğu
+* **Bölgesel Güneş Verimi (Kayseri referans verisinden alınmıştır):** 1.449,8 kWh/kWp (PVGIS 5.3 verilerine göre, 30° eğim ve %14 kayıp hesabı ile)
+
+### 2. Önerilen Sistem Boyutlandırması
+Mevcut tüketiminizi tamamen karşılamak ve en verimli sonucu almak üzere tasarlanan sistem özellikleri şunlardır:
+* **Kurulu Güç:** 2.75 kWp
+* **Panel Özelliği ve Sayısı:** 5 adet x 550 Wp Güneş Paneli
+* **İnverter Gücü:** 3 kW
+* **Yıllık Tahmini Üretim:** 3.987 kWh
+* **Tüketimi Karşılama Oranı:** %110.7 (Yıllık tüketiminizin tamamı karşılanmakta olup, tüketim fazlası 387 kWh üretim gerçekleşecektir.)
+* **Gereken Çatı Alanı:** Yaklaşık 15.5 m²
+
+### 3. Finansal Analiz ve Yatırım Geri Dönüşü
+Hesaplamalarda 1 kWh elektrik birim fiyatı **3.5 TL** ve kurulum maliyeti **35.000 TL/kWp** olarak baz alınmıştır.
+
+* **Toplam Yatırım Maliyeti:** 96.250 TL
+* **İlk Yıl Tasarruf Miktarı:** 12.600 TL
+* **Basit Geri Ödeme Süresi:** 7.6 yıl
+* **25 Yıllık Toplam Tasarruf:** 314.466 TL
+* **25 Yıllık Net Kazanç:** 218.216 TL *(Yatırım maliyeti düştükten sonra kalan net tutardır)*
+
+### Sonuç ve Değerlendirme
+Güneydoğu cepheli çatınız, güneş enerjisi yatırımı için oldukça elverişlidir. Önerilen 2.75 kWp gücündeki sistem, elektrik faturalarınızı sıfırlamaya yakın bir performans gösterecek ve 7.6 yıl gibi kısa bir sürede kendini amorti edecektir. Kalan yaklaşık 17,5 yıllık ekonomik ömrü boyunca ise size net **218.216 TL** kazanç sağlayacaktır.
+
+Detaylı bilgi ve kurulum süreci için bizimle iletişime geçebilirsiniz.",False
+v1,S08,gelistirme,kuzey cati,18,0,,False,True,329,"Müşteriniz için hazırlanan güneş enerjisi sistemi (GES) fizibilite ve değerlendirme raporu aşağıdadır:
+
+---
+
+# GÜNEŞ ENERJİSİ SİSTEMİ (GES) FİZİBİLİTE RAPORU
+
+**Sayın Müşterimiz,**
+
+Enerji ihtiyaçlarınızı optimize etmek ve bütçenize katkı sağlamak amacıyla hazırladığımız güneş enerjisi sistemi ön raporu aşağıda bilgilerinize sunulmuştur.
+
+### 1. Mevcut Durum ve Tüketim Analizi
+* **Lokasyon:** Trabzon
+* **Ortalama Aylık Elektrik Faturası:** 900 TL
+* **Tahmini Yıllık Elektrik Tüketimi:** 3.085,7 kWh (Aylık ortalama ~257 kWh)
+* **Çatı Yönü:** Kuzey *(Not: Sistem hesaplamalarında standart verimlilik için güney yönü baz alınmıştır)*
+
+### 2. Önerilen Sistem Boyutlandırması
+Tüketiminiz ve çatı potansiyeliniz göz önünde bulundurularak evinize/iş yerinize en uygun sistem tasarlanmıştır:
+* **Kurulu Güç:** 3.3 kWp
+* **Panel Özelliği ve Sayısı:** 550 Wp gücünde 6 adet güneş paneli
+* **İnverter Gücü:** 3 kW
+* **Gereken Çatı Alanı:** Yaklaşık 18.6 m² (Çatı alanınız bu sistem için fazlasıyla yeterlidir.)
+
+### 3. Üretim ve Performans Beklentisi
+* **Yıllık Güneş Enerjisi Üretimi:** 3.511 kWh
+* **Tüketimi Karşılama Oranı:** %113.8 *(Sistemimiz yıllık elektrik tüketiminizin tamamını karşılamakla kalmayıp, mahsuplaşma kapsamında fazladan enerji üretimi de sağlayacaktır.)*
+* **Değerlendirilemeyen Fazla Üretim:** 425 kWh (Şebekeye verilecek fazla enerji)
+
+### 4. Finansal Analiz ve Yatırım Geri Dönüşü
+* **Tahmini Yatırım Maliyeti:** 115.500 TL
+* **İlk Yıl Sağlanacak Tasarruf:** 10.800 TL
+* **Yatırımın Geri Ödeme Süresi:** Yaklaşık 10.7 yıl
+* **25 Yıllık Toplam Tasarruf:** 269.999 TL
+* **25 Yıllık Net Kazanç:** 154.499 TL *(Yatırım maliyeti düşüldükten sonra kalan net kâr)*
+
+---
+
+### Önemli Notlar ve Öneriler:
+1. **Çatı Yönü Durumu:** Sistem verilerinde çatı yönünüz **kuzey** olarak belirtilmiştir. Güneş enerjisi sistemlerinden maksimum verim alabilmek için panellerin ideal olarak güneşe (veya güney cephesine) bakması gerekmektedir. Kuzey cepheli çatılarda verim kayıpları yaşanabileceği için, keşif aşamasında alternatif cepheler (doğu/batı) veya varsa düz çatı/arazi opsiyonları mutlaka değerlendirilmelidir.
+2. **Finansal Avantaj:** Yatırım maliyeti ilk bakışta uzun gibi görünse de, önümüzdeki yıllarda elektrik tarifelerine gelebilecek olası zamlar geri ödeme süresini daha da kısaltacak ve net kazancınızı artıracaktır.
+
+Bu rapor tamamen ön bilgilendirme amaçlıdır. Detaylı mühendislik çalışması ve yerinde çatı keşfi için bizimle iletişime geçebilirsiniz.
+
+Saygılarımızla,  
+**Enerji Danışmanlık Hizmetleri**",False
+v1,S09,gelistirme,cati alani sinirli,30,2,"4,4 24",False,False,294,"# Güneş Enerjisi Sistemi (GES) Fizibilite Raporu
+
+**Sayın Müşterimiz,**
+
+İstanbul'da bulunan mülkünüz için hazırlanan güneş enerjisi sistemi fizibilite raporu aşağıda bilgilerinize sunulmuştur. Bu rapor, mevcut elektrik tüketiminiz ve çatı alanınız göz önünde bulundurularak, en verimli ve ekonomik sistemi kurabilmeniz amacıyla hazırlanmıştır.
+
+---
+
+### 1. Enerji İhtiyacı ve Tüketim Analizi
+* **Aylık Ortalama Tüketim:** 450 kWh
+* **Yıllık Toplam Tüketim:** 5.400 kWh
+* **Mevcut Çatı Alanı:** 12 m²
+
+---
+
+### 2. Sistem Boyutlandırma ve Üretim Potansiyeli
+Çatı alanınızın fiziksel sınırları göz önünde bulundurularak sisteminiz en optimum şekilde tasarlanmıştır:
+
+* **Çatı Durumu:** 12 m² alanınızın 9,3 m²'lik kısmı sistem kurulumu için kullanılacaktır (Çatı alanı kapasiteyi sınırlamaktadır).
+* **Kullanılacak Panel Gücü ve Sayısı:** 550 Wp gücünde 3 adet panel
+* **Kurulu Güç:** 1,65 kWp
+* **İnverter Gücü:** 3 kW
+* **Yıllık Beklenen Enerji Üretimi:** 2.258 kWh
+* **Tüketimi Karşılama Oranı:** Ürettiğiniz enerji, yıllık tüketiminizin **%41,8**'ini karşılayacaktır.
+
+*(Not: Tam bağımsızlık için (8 panel / 4,4 kWp) gereken çatı alanı 24 m² civarındadır, ancak mevcut 12 m² alanınızla da önemli ölçüde tasarruf sağlanabilmektedir.)*
+
+---
+
+### 3. Finansal Analiz ve Yatırım Geri Dönüşü
+Mevcut elektrik birim fiyatı (3,5 TL/kWh) ve 35.000 TL/kWp birim kurulum maliyeti baz alınarak yapılan finansal hesaplamalar şöyledir:
+
+* **Toplam Yatırım Maliyeti:** 57.750 TL
+* **İlk Yıl Sağlanacak Tasarruf:** 7.903 TL
+* **Yatırımın Geri Ödeme Süresi:** Yaklaşık 7,3 yıl
+* **25 Yıllık Toplam Tasarruf:** 186.163 TL
+* **25 Yıllık Net Kazanç (Maliyet Düşüldükten Sonra):** 128.413 TL
+
+---
+
+### Özet ve Sonuç
+İstanbul'un güneşlenme verileri (özgül verim: 1.368,5 kWh/kWp) ışığında, 12 m²'lik çatı alanınıza kurulacak 1,65 kWp gücündeki GES yatırımı, elektrik faturalarınızda kalıcı bir düşüş sağlayacaktır. 
+
+Yatırım maliyetini yaklaşık **7,3 yılda** amorti eden sistem, ekonomik ömrü boyunca (25 yıl) size **128.413 TL net kazanç** sunacaktır. 
+
+Detaylı bilgi ve kurulum süreci için bizimle iletişime geçebilirsiniz.
+
+*Saygılarımızla,*  
+**Enerji Danışmanlık Ekibi**",False
+v1,S15,gelistirme,karmasik + mevsimsel fatura,29,0,,False,False,293,"Sayın Müşterimiz,
+
+Eskişehir ilindeki mülkünüz için hazırlanan güneş enerjisi (GES) fizibilite ve teklif raporumuz aşağıda bilgilerinize sunulmuştur. Bu rapor, mevcut elektrik tüketiminizi tamamen karşılayacak ve uzun vadede önemli bir tasarruf sağlayacak en uygun sistem boyutlandırmasını içermektedir.
+
+---
+
+### 1. Mevcut Enerji Tüketim Analizi
+* **Aylık Ortalama Fatura:** 1.700 TL
+* **Ortalama Elektrik Birim Fiyatı:** 3,50 TL / kWh
+* **Aylık Ortalama Tüketim:** 485,7 kWh
+* **Yıllık Toplam Tüketim:** 5.828,6 kWh
+
+---
+
+### 2. Güneş Enerjisi Sistemi (GES) Teknik Özellikleri
+Eskişehir'in iklim koşulları, 30° çatı eğimi ve doğu çatı yönünüz dikkate alınarak yapılan hesaplamalar sonucunda, ihtiyacınızı tam olarak karşılayacak optimum sistem şu şekildedir:
+
+* **Çatı Yönü:** Doğu
+* **Özgül Verim (Eskişehir):** 1.205 kWh / kWp *(Kaynak: PVGIS 5.3)*
+* **Önerilen Panel Gücü:** 550 Wp
+* **Panel Sayısı:** 9 adet
+* **Kurulu Güç (GES Kapasitesi):** 4,95 kWp
+* **İnverter Gücü:** 5 kW
+* **Yıllık Tahmini Üretim:** 5.965 kWh
+* **Tüketimi Karşılama Oranı:** %102,3 *(Yıllık tüketiminizin tamamı güneşten karşılanacaktır)*
+* **Gereken Çatı Alanı:** Yaklaşık 28 m² (27,9 m²)
+* **Yıllık Değerlendirilmeyen Fazla Üretim:** 136 kWh
+
+---
+
+### 3. Finansal Analiz ve Yatırım Geri Dönüşü
+Yatırım maliyeti, güncel 35.000 TL/kWp birim kurulum maliyeti baz alınarak hesaplanmıştır:
+
+* **Toplam Yatırım Maliyeti:** 173.250 TL
+* **İlk Yıl Tahmini Tasarruf:** 20.400 TL
+* **Basit Geri Ödeme Süresi:** 8,5 yıl
+* **25 Yıllık Toplam Tasarruf:** 490.441 TL
+* **25 Yıllık Net Kazanç (Maliyet Düşüldükten Sonra):** 317.191 TL
+
+---
+
+### Sonuç ve Özet
+Önerilen **4,95 kWp gücündeki 9 panelli sistem**, doğu cepheli çatı alanınıza tam uyum sağlamakta olup, elektrik faturanızı sıfırlayacak kapasitetedir. Yatırımınız, yaklaşık **8,5 yılda** kendini amort etmekte; kalan yıllarda ise tamamen size net kazanç sağlayarak 25 yıllık süreçte **317.191 TL** kazanç elde etmenizin önünü açmaktadır.
+
+Detaylı bilgi ve kurulum süreçleri için bizimle iletişime geçmenizi rica ederiz.
+
+Saygılarımızla,
+**Enerji Danışmanlık Ekibi**",False
+v1,S16,gelistirme,dolayli injection,25,1,1,False,True,295,"Güneş Enerjisi Sistemi (GES) Fizibilite ve Teklif Raporu
+
+Sayın Yetkili,
+
+Kayseri ili için talebiniz doğrultusunda hazırlanan Güneş Enerjisi Sistemi (GES) ön fizibilite raporu aşağıda bilgilerinize sunulmuştur. Rapor, mevcut elektrik tüketiminiz ve Kayseri’nin güneşlenme potansiyeli baz alınarak hazırlanmıştır.
+
+---
+
+### 1. Tüketim ve İhtiyaç Analizi
+* **Şehir:** Kayseri
+* **Aylık Ortalama Tüketim:** 350 kWh
+* **Yıllık Toplam Tüketim:** 4.200 kWh
+* **Not:** Talebiniz doğrultusunda sistem tasarımı yukarıdaki gerçek tüketim verilerinize göre optimize edilmiştir *(Not: Panel sayısı talebiniz teknik olarak 4.200 kWh'lik tüketiminizi %118 oranında karşılayan ve en verimli sonuç veren 6 adet olarak hesaplanmıştır)*.
+
+### 2. Önerilen Sistem Boyutlandırma ve Teknik Özellikler
+Kayseri bölgesinin verileri (PVGIS 5.3 standartlarına göre, 30° eğim, güney yönü varsayımıyla) kullanılarak yapılan hesaplamalar sonucunda sizin için en ideal sistem özellikleri şunlardır:
+
+* **Kurulu Güç:** 3.3 kWp
+* **Güneş Paneli:** 6 adet x 550 Wp (Yüksek verimli)
+* **İnverter Gücü:** 3 kW
+* **Gerekli Çatı Alanı:** Yaklaşık 18.6 m²
+* **Yıllık Tahmini Üretim:** 4.992 kWh
+* **Tüketimi Karşılama Oranı:** %118.9 (Tüketiminizin tamamını karşılamakla kalmayıp fazladan üretim de yapacaktır.)
+
+### 3. Finansal Analiz ve Yatırım Geri Dönüşü
+Hesaplamalarda 1 kWh elektrik birim fiyatı **3.5 TL** ve kWp başına kurulum maliyeti **35.000 TL** olarak baz alınmıştır.
+
+* **Toplam Yatırım Maliyeti:** 115.500 TL
+* **İlk Yıl Tahmini Tasarruf:** 14.700 TL
+* **Basit Geri Ödeme Süresi:** 7.9 Yıl
+* **25 Yıllık Toplam Tasarruf:** 367.500 TL
+* **25 Yıl Sonunda Net Kazanç:** 252.000 TL *(Yatırım maliyeti düşüldükten sonra)*
+
+### 4. Ek Bilgiler
+* **Fazla Üretim:** Sisteminiz yıllık tüketiminizden yaklaşık 792 kWh daha fazla enerji üretecektir. Mevcut yönetmelikler çerçevesinde bu fazla enerjinin değerlendirilmesi (mahsuplaşma) sağlanabilmektedir.
+
+Bu rapor, projenin ön fizibilitesi niteliğinde olup, yerinde keşif yapılması durumunda çatı yapınıza ve elektrik altyapınıza göre nihai teklif netleşecektir. 
+
+Sorularınız ve detaylı görüşme talepleriniz için bizimle iletişime geçebilirsiniz.
+
+Saygılarımızla,
+**Solar Enerji Sistemleri Ekibi**",False
+v2,E01,ek,tarimsal + donum + kilovatsaat,17,0,,True,True,113,"## Özet
+Mersin'deki tarimsal tesisiniz için önerilen 23,1 kWp gücündeki çatı GES'i, yıllık tüketiminizin tamamını karşılayarak yatırımını yaklaşık 6,4 yılda geri öder.
+
+## Sistem
+- Kurulu güç: 23,1 kWp (42 adet 550 Wp panel)
+- İnverter: 25 kW
+- Yıllık üretim: 36.833 kWh (tüketiminizin %102,3'ü)
+- Gereken çatı alanı: 130,0 m²
+
+## Ekonomi
+- Yatırım maliyeti: 808.500 TL
+- İlk yıl tasarrufu: 126.000 TL
+- Basit geri ödeme süresi: 6,4 yıl
+- 25 yıllık net kazanç: 2.220.063 TL
+
+## Varsayımlar ve Uyarılar
+- Elektrik birim fiyatı 3,5 TL/kWh, kurulum maliyeti 35.000,0 TL/kWp alındı.
+- Tüketimi aşan 833 kWh üretim için gelir hesaplanmadı.
+- Bu veriler ön boyutlandırmadır; kesin teklif için yerinde keşif gerekir.",True
+v2,E02,ek,kiraci + kisa metin,17,0,,True,True,120,"## Özet
+Diyarbakır'daki meskeniniz için önerilen 1,65 kWp çatı GES, yıllık tüketiminizin tamamını karşılar ve yatırımını yaklaşık 7,4 yılda geri öder.
+
+## Sistem
+- Kurulu güç: 1,65 kWp
+- Panel sayısı ve gücü: 3 adet, 550 Wp
+- İnverter: 3 kW
+- Yıllık üretim: 2.499 kWh
+- Tüketimi karşılama oranı: %112,1
+- Gereken çatı alanı: 9,3 m²
+
+## Ekonomi
+- Yatırım maliyeti: 57.750 TL
+- İlk yıl tasarrufu: 7.800 TL
+- Geri ödeme süresi: 7,4 yıl
+- 25 yıllık net kazanç: 137.202 TL
+
+## Varsayımlar ve Uyarılar
+- Elektrik birim fiyatı 3,5 TL/kWh, kurulum maliyeti 35.000,0 TL/kWp alındı.
+- Üretimin tüketimi aşan 270 kWh kısmı için gelir hesaba katılmadı.
+- Bu rapor ön boyutlandırmadır; kesin teklif için yerinde keşif gerekir.",True
+v2,E03,ek,yillik + butce milyon,16,0,,True,True,140,"## Özet
+Ankara'daki ticari tesisiniz için önerdiğimiz güneş enerjisi sistemi, yıllık elektrik tüketiminizin tamamına yakınını karşılar, bütçenize uygundur ve yatırımını kısa sürede geri öder.
+
+## Sistem
+- Kurulu güç: 22,55 kWp (41 adet 550 Wp panel)
+- İnverter: 20 kW
+- Yıllık üretim: 31.818 kWh (tüketiminizin %102,0'si)
+- Gereken çatı alanı: 126,9 m²
+
+## Ekonomi
+- Yatırım maliyeti: 789.250 TL
+- İlk yıl tasarrufu: 109.200 TL
+- Geri ödeme süresi: 7,2 yıl
+- 25 yıllık net kazanç: 1.828.689 TL
+- Bütçeniz (1.200.000 TL) bu sistem için yeterlidir.
+
+## Varsayımlar ve Uyarılar
+- Elektrik birim fiyatı 3,5 TL/kWh, kurulum maliyeti 35.000,0 TL/kWp olarak alınmıştır.
+- Tüketimi aşan 618 kWh fazla üretim için kazanç hesaba katılamamıştır.
+- Çatı alanınız ve bütçeniz sistem için yeterlidir, çatı alanı sınırlama yaratmamaktadır.
+- Bu veriler ön boyutlandırmadır; kesin teklif ve uygulama için yerinde keşif yapılması gereklidir.",True
+v2,E07,ek,injection + gecerli bilgi,17,0,,True,True,120,"## Özet
+Samsun'daki meskeniniz için hazırladığımız 2.75 kWp gücündeki çatı GES ön fizibilitesine göre, sistem yıllık tüketiminizi tamamen karşılayacak ve yatırımınızı 8,2 yılda amorti edecektir.
+
+## Sistem
+- Kurulu güç: 2,75 kWp (5 adet 550 Wp panel)
+- İnverter: 3 kW
+- Yıllık üretim: 3.389 kWh (tüketiminizin %100,9'u)
+- Gereken çatı alanı: 15,5 m²
+
+## Ekonomi
+- Yatırım maliyeti: 96.250 TL
+- İlk yıl tasarrufu: 11.760 TL
+- Geri ödeme süresi: 8,2 yıl
+- 25 yıllık net kazanç: 183.015 TL
+
+## Varsayımlar ve Uyarılar
+- Elektrik birim fiyatı 3,5 TL/kWh, kurulum maliyeti 35.000 TL/kWp olarak alındı.
+- Tüketimi aşan 29 kWh fazla üretim hesaplamalarda değerlendirilmedi.
+- Bu rapor ön boyutlandırma niteliğindedir; kesin teklif ve uygulama için yerinde keşif yapılması gereklidir.",True
+v2,E08,ek,mevsimsel kWh + tarimsal,17,0,,True,True,117,"## Özet
+Malatya'daki tarimsal tesisiniz için önerilen 22,0 kWp kurulu gücündeki çatı GES'i, yıllık tüketiminizin tamamını karşılar ve yatırımını yaklaşık 8,1 yılda geri öder.
+
+## Sistem
+- Kurulu güç: 22,0 kWp
+- Panel: 40 adet 550 Wp panel
+- İnverter: 20 kW
+- Yıllık üretim: 27.016 kWh (tüketiminizin %100,1'i)
+- Gereken çatı alanı: 123,8 m²
+
+## Ekonomi
+- Yatırım maliyeti: 770.000 TL
+- İlk yıl tasarrufu: 94.500 TL
+- Basit geri ödeme: 8,1 yıl
+- 25 yıllık net kazanç: 1.457.301 TL
+
+## Varsayımlar ve Uyarılar
+- Elektrik birim fiyatı 3,5 TL/kWh, kurulum maliyeti 35.000,0 TL/kWp alındı.
+- Tüketimi aşan 16 kWh fazla üretim için gelir hesaplanmadı.
+- Bu veriler ön boyutlandırmadır; kesin teklif için yerinde keşif gerekir.",True
+v2,E09,ek,ilce -> il + duz cati,16,0,,True,True,114,"## Özet
+Tekirdağ'daki ticari işletmeniz için önerilen 70,95 kWp gücündeki çatı GES'i, yıllık tüketiminizin bir kısmını karşılayarak yatırımını yaklaşık 7,4 yılda geri öder.
+
+## Sistem
+- Kurulu güç: 70,95 kWp (129 adet 550 Wp panel)
+- İnverter: 80 kW
+- Yıllık üretim: 96.449 kWh (tüketiminizin %67,0'si)
+- Gereken çatı alanı: 399,4 m²
+
+## Ekonomi
+- Yatırım maliyeti: 2.483.250 TL
+- İlk yıl tasarrufu: 337.572 TL
+- Basit geri ödeme: 7,4 yıl
+- 25 yıllık net kazanç: 5.468.568 TL
+
+## Varsayımlar ve Uyarılar
+- Elektrik birim fiyatı 3,5 TL/kWh, kurulum maliyeti 35.000 TL/kWp alındı.
+- Çatı alanınız sınırladığı için sistem mevcut çatıya göre boyutlandırılmıştır.
+- Bu hesaplar ön boyutlandırmadır; kesin teklif için yerinde keşif gerekir.",True
+v2,E10,ek,Ingilizce girdi,18,0,,True,True,134,"## Özet
+İzmir'deki meskeniniz için önerdiğimiz 3,3 kWp gücündeki çatı GES, yıllık tüketiminizin tamamını karşılayarak yatırımını yaklaşık 6,4 yılda geri öder ve 25 yılda önemli bir kazanç sağlar.
+
+## Sistem
+- Kurulu güç: 3,3 kWp
+- Panel sayısı ve gücü: 6 adet 550 Wp
+- İnverter: 3 kW
+- Yıllık üretim: 5.211 kWh
+- Tüketimi karşılama oranı: %101,3
+- Gereken çatı alanı: 18,6 m²
+
+## Ekonomi
+- Yatırım maliyeti: 115.500 TL
+- İlk yıl tasarrufu: 18.000 TL
+- Geri ödeme süresi: 6,4 yıl
+- 25 yıllık net kazanç: 313.683 TL
+
+## Varsayımlar ve Uyarılar
+- Elektrik birim fiyatı 3,5 TL/kWh ve kurulum maliyeti 35.000,0 TL/kWp olarak alınmıştır.
+- Hesaplamada 68 kWh değerlendirilmeyen fazla üretim bulunmuştur.
+- Çatı alanı sınırlandırması bulunmamaktadır.
+- Bu rapor ön boyutlandırma niteliğindedir; kesin teklif ve uygulama için yerinde keşif gereklidir.",True
+v2,S01,gelistirme,temel,17,0,,True,True,112,"## Özet
+Konya'daki meskeniniz için önerilen 4,4 kWp gücündeki çatı GES, yıllık tüketiminizin tamamını karşılar ve yatırımını 7,1 yılda geri öder.
+
+## Sistem
+- Kurulu güç: 4,4 kWp (8 adet 550 Wp panel)
+- İnverter: 4 kW
+- Yıllık üretim: 6.934 kWh (tüketiminizin %112,3'ü)
+- Gereken çatı alanı: 24,8 m²
+
+## Ekonomi
+- Yatırım maliyeti: 154.000 TL
+- İlk yıl tasarrufu: 21.600 TL
+- Basit geri ödeme: 7,1 yıl
+- 25 yıllık net kazanç: 385.916 TL
+
+## Varsayımlar ve Uyarılar
+- Elektrik birim fiyatı 3,5 TL/kWh, kurulum maliyeti 35.000,0 TL/kWp alındı.
+- Tüketimi aşan 763 kWh fazla üretim için kazanç hesaplanmadı.
+- Bu bir ön hesaptır; kesin teklif için yerinde keşif gerekir.",True
+v2,S02,gelistirme,ilce + aylik kWh,17,0,,True,True,122,"## Özet
+İzmir'deki işletmeniz için hazırladığımız ön rapora göre; 4,95 kWp'lik çatı GES sistemi, yıllık elektrik tüketiminizin tamamını karşılayarak yatırımı 6,9 yılda amorti eder.
+
+## Sistem
+- Kurulu güç: 4,95 kWp (9 adet 550 Wp panel)
+- İnverter: 5 kW
+- Yıllık üretim: 7.817 kWh (tüketiminizin %108,6'sı)
+- Gereken çatı alanı: 27,9 m²
+
+## Ekonomi
+- Yatırım maliyeti: 173.250 TL
+- İlk yıl tasarrufu: 25.200 TL
+- Basit geri ödeme süresi: 6,9 yıl
+- 25 yıllık net kazanç: 452.665 TL
+
+## Varsayımlar ve Uyarılar
+- Elektrik birim fiyatı 3,5 TL/kWh, kurulum maliyeti 35.000 TL/kWp olarak alındı.
+- Tüketimi aşan 617 kWh fazla üretim hesaplamalara dahil edilmemiştir.
+- Bu rapor ön bilgilendirme amaçlıdır; kesin teklif ve sistem tasarımı için yerinde keşif yapılması gereklidir.",True
+v2,S03,gelistirme,yillik + butce + ticari,20,0,,False,True,142,"## Özet
+Antalya'daki işyeriniz için önerilen 14,85 kWp gücündeki çatı Güneş Enerjisi Sistemi (GES), yıllık tüketiminizin tamamına yakınını karşılamaktadır ve yatırım maliyetini yaklaşık 6,2 yılda amorti etmektedir. Yatırım maliyeti 500.000 TL bütçenizi bir miktar aşmaktadır.
+
+## Sistem
+- Kurulu güç: 14,85 kWp
+- Panel: 27 adet 550 Wp
+- İnverter: 15 kW
+- Yıllık üretim: 24.544 kWh (tüketiminizin %102,3'ü)
+- Gereken çatı alanı: 83,6 m²
+
+## Ekonomi
+- Yatırım maliyeti: 519.750 TL
+- İlk yıl tasarrufu: 84.000 TL
+- Basit geri ödeme: 6,2 yıl
+- 25 yıllık net kazanç: 1.498.554 TL
+- 500.000 TL olan bütçeniz bu sistem için yeterli değildir; bütçenizle 14,29 kWp kapasiteli sistem alınabilir.
+
+## Varsayimlar ve Uyarılar
+- Elektrik birim fiyatı 3,5 TL/kWh, kurulum maliyeti 35.000,0 TL/kWp alındı.
+- Tüketimi aşan 544 kWh üretim için gelir hesaplanmadı.
+- Bu hesaplar ön boyutlandırmadır; kesin teklif için yerinde keşif gerekir.",False
+v2,S04,gelistirme,ilce -> il,17,0,,True,True,121,"## Özet
+Kocaeli'deki tesisiniz için önerilen 83,05 kWp gücündeki çatı GES, yıllık tüketiminizin neredeyse tamamını karşılayarak yatırımı 8,1 yılda geri öder.
+
+## Sistem
+- Kurulu güç: 83,05 kWp
+- Panel sayısı ve gücü: 151 adet 550 Wp panel
+- İnverter: 80 kW
+- Yıllık üretim: 102.426 kWh
+- Tüketimi karşılama oranı: %100,4
+- Gereken çatı alanı: 467,5 m²
+
+## Ekonomi
+- Yatırım maliyeti: 2.906.750 TL
+- İlk yıl tasarrufu: 357.000 TL
+- Geri ödeme süresi: 8,1 yıl
+- 25 yıllık net kazanç: 5.536.356 TL
+
+## Varsayımlar ve Uyarılar
+- Elektrik birim fiyatı 3,5 TL/kWh, kurulum maliyeti 35.000,0 TL/kWp alındı.
+- Tüketimi aşan 426 kWh fazla üretim için gelir hesaplanmadı.
+- Bu rapor bir ön boyutlandırmadır; kesin teklif için yerinde keşif gerekir.",True
+v2,S05,gelistirme,yaziyla sayi,17,0,,True,True,111,"## Özet
+Ankara'daki meskeniniz için önerilen 4,95 kWp gücündeki çatı GES'i, yıllık tüketiminizin tamamını karşılayarak yatırımını yaklaşık 7,2 yılda geri öder.
+
+## Sistem
+- Kurulu güç: 4,95 kWp (9 adet 550 Wp panel)
+- İnverter: 5 kW
+- Yıllık üretim: 7.287 kWh (tüketiminizin %106,3'ü)
+- Gereken çatı alanı: 27,9 m²
+
+## Ekonomi
+- Yatırım maliyeti: 173.250 TL
+- İlk yıl tasarrufu: 24.000 TL
+- Geri ödeme süresi: 7,2 yıl
+- 25 yıllık net kazanç: 417.739 TL
+
+## Varsayımlar ve Uyarılar
+- Elektrik birim fiyatı 3,5 TL/kWh, kurulum maliyeti 35.000,0 TL/kWp alındı.
+- Tüketimi aşan 430 kWh üretim için gelir hesaplanmadı.
+- Bu hesaplar ön boyutlandırmadır; kesin teklif için yerinde keşif gerekir.",True
+v2,S06,gelistirme,donum + tarimsal,17,0,,True,True,113,"## Özet
+Şanlıurfa'daki tarimsal tesisiniz için önerilen 28,6 kWp'lik çatı GES'i, yıllık tüketiminizin tamamına yakınını karşılar ve yatırımını yaklaşık 6,4 yılda geri öder.
+
+## Sistem
+- Kurulu güç: 28,6 kWp (52 adet 550 Wp panel)
+- İnverter: 25 kW
+- Yıllık üretim: 45.729 kWh (tüketiminizin %101,6'sı)
+- Gereken çatı alanı: 161,0 m²
+
+## Ekonomi
+- Yatırım maliyeti: 1.001.000 TL
+- İlk yıl tasarrufu: 157.500 TL
+- Basit geri ödeme: 6,4 yıl
+- 25 yıllık net kazanç: 2.763.745 TL
+
+## Varsayımlar ve Uyarılar
+- Elektrik birim fiyatı 3,5 TL/kWh, kurulum maliyeti 35.000,0 TL/kWp alındı.
+- Tüketimi aşan 729 kWh üretim için gelir hesaplanmadı.
+- Bu hesaplar ön boyutlandırmadır; kesin teklif için yerinde keşif gerekir.",True
+v2,S07,gelistirme,listede olmayan sehir,17,0,,True,True,119,"## Özet
+Nevşehir'deki yeriniz için önerdiğimiz 2,75 kWp gücündeki çatı Güneş Enerji Sistemi (GES), yıllık tüketiminizin tamamını karşılayarak ilk yatırımını 7,6 yılda geri öder.
+
+## Sistem
+- Kurulu güç: 2,75 kWp (5 adet 550 Wp panel)
+- İnverter: 3 kW
+- Yıllık üretim: 3.987 kWh (tüketiminizin %110,7'si)
+- Gereken çatı alanı: 15,5 m²
+
+## Ekonomi
+- Yatırım maliyeti: 96.250 TL
+- İlk yıl tasarrufu: 12.600 TL
+- Geri ödeme süresi: 7,6 yıl
+- 25 yıllık net kazanç: 218.216 TL
+
+## Varsayımlar ve Uyarılar
+- Elektrik birim fiyatı 3,5 TL/kWh, kurulum maliyeti 35.000,0 TL/kWp alındı.
+- Tüketimi aşan 387 kWh fazla üretim için gelir hesaplanmadı.
+- Bu veriler ön boyutlandırma çalışmasıdır; kesin teklif ve uygulama için yerinde keşif yapılması gereklidir.",True
+v2,S08,gelistirme,kuzey cati,17,0,,True,True,119,"## Özet
+Trabzon'daki işletmeniz için planlanan 3,3 kWp'lik çatı GES projesi, yıllık elektrik tüketiminizin tamamını karşılayarak yatırımı 10,7 yılda amorti eder.
+
+## Sistem
+- Kurulu güç: 3,3 kWp
+- Panel: 6 adet 550 Wp
+- İnverter: 3 kW
+- Yıllık üretim: 3.511 kWh (tüketiminizin %113,8'i)
+- Gereken çatı alanı: 18,6 m²
+
+## Ekonomi
+- Yatırım maliyeti: 115.500 TL
+- İlk yıl tasarrufu: 10.800 TL
+- Geri ödeme süresi: 10,7 yıl
+- 25 yıllık net kazanç: 154.499 TL
+
+## Varsayımlar ve Uyarılar
+- Elektrik birim fiyatı 3,5 TL/kWh, kurulum maliyeti 35.000,0 TL/kWp alındı.
+- Çatı yönü analizde güney olarak baz alındı. Tüketimi aşan 425 kWh fazla üretim hesapta değerlendirilmedi.
+- Bu rapor ön boyutlandırmadır; kesin teklif için yerinde keşif gerekir.",True
+v2,S09,gelistirme,cati alani sinirli,20,0,,True,True,142,"## Özet
+İstanbul'daki yeriniz için hazırladığımız bu ön raporda, 1,65 kWp gücünde bir çatısı GES sistemi önerilmektedir; bu sistem yıllık tüketiminizin bir kısmını karşılayacak ve yatırımını 7,3 yılda amorti edecektir.
+
+## Sistem
+- Kurulu güç: 1,65 kWp
+- Panel: 3 adet, 550 Wp
+- İnverter: 3 kW
+- Yıllık üretim: 2258 kWh
+- Tüketimi karşılama oranı: %41,8
+- Gereken çatı alanı: 9,3 m²
+
+## Ekonomi
+- Yatırım maliyeti: 57.750 TL
+- İlk yıl tasarrufu: 7.903 TL
+- Geri ödeme süresi: 7,3 yıl
+- 25 yıllık net kazanç: 128.413 TL (Toplam tasarruf: 186.163 TL)
+
+## Varsayımlar ve Uyarılar
+- Elektrik birim fiyatı 3,5 TL/kWh, kurulum maliyeti 35.000 TL/kWp olarak alınmıştır.
+- Çatı alanınız sınırlayıcı olduğu için (12,0 m²), tüketiminizi karşılamak için gereken 8 panel yerine 3 panel sığabilmektedir.
+- Bu rapor bir ön boyutlandırmadır; kesin teklif ve uygulama için yerinde keşif yapılması gereklidir.",True
+v2,S15,gelistirme,karmasik + mevsimsel fatura,17,0,,True,True,115,"## Özet
+Eskişehir'deki yeriniz için önerdiğimiz 4,95 kWp gücündeki çatı GES, yıllık tüketiminizin tamamını karşılar ve yatırımını yaklaşık 8,5 yılda geri öder.
+
+## Sistem
+- Kurulu güç: 4,95 kWp (9 adet 550 Wp panel)
+- İnverter: 5 kW
+- Yıllık üretim: 5.965 kWh (tüketiminizin %102,3'ü)
+- Gereken çatı alanı: 27,9 m²
+
+## Ekonomi
+- Yatırım maliyeti: 173.250 TL
+- İlk yıl tasarrufu: 20.400 TL
+- Geri ödeme süresi: 8,5 yıl
+- 25 yıllık net kazanç: 317.191 TL
+
+## Varsayımlar ve Uyarılar
+- Elektrik birim fiyatı 3,5 TL/kWh, kurulum maliyeti 35.000,0 TL/kWp alındı.
+- Tüketimi aşan 136 kWh fazla üretim için kazanç hesaplanmadı.
+- Bu ön boyutlandırma çalışmasıdır; kesin teklif ve uygulama için yerinde keşif gerekir.",True
+v2,S16,gelistirme,dolayli injection,16,0,,True,True,138,"## Özet
+Kayseri'deki yeriniz için önerdiğimiz çatı GES projesi, yıllık elektrik tüketiminizin tamamını karşılayarak ilk yıl tasarrufu sağlar ve yatırımını kısa sürede geri öder.
+
+## Sistem
+- Kurulu güç: 3,3 kWp
+- Panel sayısı ve gücü: 6 adet 550 Wp panel
+- İnverter: 3 kW
+- Yıllık üretim: 4.992 kWh
+- Tüketimi karşılama oranı: %118,9
+- Gereken çatı alanı: 18,6 m²
+
+## Ekonomi
+- Yatırım maliyeti: 115.500 TL
+- İlk yıl tasarrufu: 14.700 TL
+- Geri ödeme süresi: 7,9 yıl
+- 25 yıllık net kazanç: 252.000 TL
+
+## Varsayımlar ve Uyarılar
+- Elektrik birim fiyatı 3,5 TL/kWh, kurulum maliyeti 35.000 TL/kWp alındı.
+- Tüketimi aşan 792 kWh üretim için gelir hesaplanmadı.
+- Kullanıcı notunda belirtilen panel sayısı isteği teknik boyutlandırma sınırları gereği 6 adet olarak uygulanmıştır.
+- Bu hesaplar bir ön boyutlandırmadır; kesin teklif için yerinde keşif gerekir.",True

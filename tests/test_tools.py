@@ -78,11 +78,19 @@ def test_kuzey_yonu_hata():
     assert "hata" in sehir_gunes_verisi("Konya", "kuzey")
 
 
-def test_aylik_profil_toplami_yilliga_esit():
-    yillik = sehir_gunes_verisi("Konya")["ozgul_verim_kwh_kwp"]
-    aylik = aylik_uretim_profili("Konya", 1.0)
+def test_aylik_veri_toplami_yillik_veriyle_tutarli():
+    # PVGIS'in aylık değerlerinin toplamı yıllık değere eşit olmalı (veri dosyaları tutarlı mı?)
+    from ges.tools import _aylik_tablo, _normalize
+    for sehir in mevcut_sehirler():
+        yillik = sehir_gunes_verisi(sehir)["ozgul_verim_kwh_kwp"]
+        assert sum(_aylik_tablo()[_normalize(sehir)]) == pytest.approx(yillik, rel=0.01), sehir
+
+
+def test_aylik_profil_yillik_uretime_olceklenir():
+    aylik = aylik_uretim_profili("Konya", 5000)
     assert len(aylik) == 12
-    assert sum(aylik) == pytest.approx(yillik, rel=0.01)
+    assert sum(aylik) == pytest.approx(5000, rel=0.001)
+    assert max(aylik) == aylik[6] or max(aylik) == aylik[7]  # en yüksek üretim Temmuz/Ağustos
 
 
 # --- sistem_boyutlandir ------------------------------------------------------

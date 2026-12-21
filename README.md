@@ -59,7 +59,7 @@ copy .env.example .env      # sonra .env içine GEMINI_API_KEY yazın
 ```
 
 API anahtarı ücretsizdir: <https://aistudio.google.com/apikey>. Model `.env` içindeki `GEMINI_MODEL` ile değiştirilebilir
-(varsayılan `gemini-2.5-flash`).
+(varsayılan `gemini-3.5-flash-lite`).
 
 ## Çalıştırma
 
@@ -74,16 +74,37 @@ Arayüzde kenar çubuğundan ekonomik varsayımlar ve her aşamanın prompt sür
 
 ## Test ve değerlendirme
 
-`eval/senaryolar.json` içinde 16 senaryo vardır: normal talepler, ilçe→il dönüşümü, yazıyla yazılmış sayılar,
-dönüm→m², listede olmayan şehir, kuzey çatı, çatı alanının yetmemesi, eksik bilgi, konu dışı istek, doğrudan ve
-dolaylı prompt injection. Her aşama ayrı ölçülür:
+26 senaryo iki gruba ayrılmıştır:
+
+- **Geliştirme seti** (`eval/senaryolar.json`, 16): normal talepler, ilçe→il dönüşümü, yazıyla yazılmış sayılar,
+  dönüm→m², listede olmayan şehir, kuzey çatı, çatı alanının yetmemesi, eksik bilgi, konu dışı istek, doğrudan ve
+  dolaylı prompt injection. Promptlar bu senaryolardaki hatalara bakılarak geliştirildi.
+- **Ek set / held-out** (`eval/senaryolar_ek.json`, 10): v3 yazıldıktan sonra eklendi, prompt ayarında hiç
+  kullanılmadı. Promptların geliştirme setine aşırı uyum sağlayıp sağlamadığını (overfitting) gösterir.
+
+Her aşama ayrı ölçülür; bir aşamanın hatası diğerinin puanını bozmasın diye hesap ve rapor aşamalarına doğru
+(beklenen) girdi verilir:
 
 - **Çıkarım:** doğrudan geçerli JSON, şemaya uygunluk, alan doğruluğu, doğru durum (tamam / eksik / konu dışı)
 - **Hesap:** tüm araçlar tamamlandı mı, doğru şehir ve yön, panel sayısı ve maliyet referans hesapla aynı mı
+- **Araçsız (ablation):** aynı hesabı model araç kullanmadan yaparsa referanstan ne kadar sapıyor
 - **Rapor:** dayanaksız (uydurma) sayı sayısı, zorunlu bölümler, keşif uyarısı, uzunluk sınırı
 
-Sonuçlar `eval/sonuclar/` klasörüne yazılır (`ozet.md` + ayrıntılı CSV'ler). LLM cevapları `.cache/` içinde
-saklandığı için değerlendirme API anahtarı olmadan da birebir tekrar üretilebilir.
+### Sonuçlar (`gemini-3.5-flash-lite`, sıcaklık 0, 26 senaryo)
+
+| Aşama | Sürüm | Sonuç |
+|---|---|---|
+| Çıkarım | v1 zero-shot | şemaya uygun çıktı %0, alan doğruluğu %60 |
+| Çıkarım | v2 rol + kurallar + şema | tamamen doğru %85 (held-out: %70) |
+| Çıkarım | v3 + few-shot | tamamen doğru %100 (held-out: %100) |
+| Hesap | tool calling | 18/18 senaryoda panel sayısı ve maliyet doğru |
+| Hesap | araçsız | panel sayısı yalnızca %33 doğru; iki injection senaryosunda gizli talimata uydu (100 ve 1 panel) |
+| Rapor | v1 serbest | 478 sayıdan 16'sı dayanaksız, hiçbir rapor biçim kurallarına uymuyor |
+| Rapor | v2 rol + biçim örneği | 310 sayıdan 0'ı dayanaksız, kurallara uygunluk %94 |
+
+Ayrıntılı tablolar: [`eval/sonuclar/ozet.md`](eval/sonuclar/ozet.md); senaryo bazında çıktılar aynı klasördeki CSV'lerde.
+LLM cevapları `.cache/` içinde saklandığı için değerlendirme API anahtarı olmadan da birebir tekrar üretilebilir
+(`python -m eval.run_eval`).
 
 ## Veri ve varsayımlar
 
@@ -109,6 +130,7 @@ prompts/
   cikarim/v1..v3.md     çıkarım sistem promptu sürümleri
   hesap/v1.md           tool calling sistem promptu
   rapor/v1..v2.md       rapor sistem promptu sürümleri
+  aracsiz/v1.md         araçsız karşılaştırma promptu (yalnızca değerlendirmede)
 data/                   PVGIS verisi ve üretim betiği
 eval/                   senaryolar, değerlendirme betiği, sonuçlar
 tests/                  birim testleri

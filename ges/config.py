@@ -15,7 +15,7 @@ CACHE_DIR = ROOT / ".cache"
 load_dotenv(ROOT / ".env")
 
 # Model ayarları (.env ile değiştirilebilir)
-MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
 TEMPERATURE = 0.0  # tekrarlanabilir test sonuçları için
 
 # Aktif prompt sürümleri (optimizasyon sonunda seçilen en iyi sürümler)

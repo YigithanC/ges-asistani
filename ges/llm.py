@@ -24,6 +24,10 @@ class AnahtarYokHatasi(RuntimeError):
     pass
 
 
+# Bu çalıştırmada okunan/yazılan önbellek dosyaları (eski, artık kullanılmayanları temizlemek için)
+KULLANILAN_ONBELLEK: set[str] = set()
+
+
 @lru_cache(maxsize=1)
 def istemci() -> genai.Client:
     anahtar = os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY")
@@ -66,6 +70,7 @@ def uret(
     """generate_content sarmalayıcısı: önbellek + 429/503 için yeniden deneme."""
     model = model or config.MODEL
     yol = config.CACHE_DIR / f"{_anahtar(model, contents, cfg)}.json"
+    KULLANILAN_ONBELLEK.add(yol.name)
     if onbellek and yol.exists():
         return types.GenerateContentResponse.model_validate_json(yol.read_text(encoding="utf-8"))
 

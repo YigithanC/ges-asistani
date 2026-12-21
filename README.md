@@ -1,0 +1,115 @@
+# ☀️ GES Boyutlandırma Asistanı
+
+Büyük dil modeli (LLM) ve Prompt Engineering teknikleriyle geliştirilmiş, çatı/arazi güneş enerjisi
+santrali (GES) için **ön boyutlandırma ve fizibilite** yapan web uygulaması.
+
+> Dönem projesi: Büyük Dil Modelleri ve Prompt Engineering
+
+## Problem
+
+Güneş paneli kurdurmak isteyen bir ev veya işyeri sahibi; kaç panel gerektiğini, kendi şehrinde ne kadar
+üretim olacağını, maliyeti ve geri ödeme süresini ancak bir firmadan keşif ve teklif aldıktan sonra öğrenebiliyor.
+Bu uygulama, kullanıcının **kendi cümleleriyle** yazdığı talepten ("Konya'da evim var, faturam ayda 1800 TL,
+çatım güneye bakıyor") bu ön hesabı birkaç saniyede çıkarır ve hesabın her adımını şeffaf biçimde gösterir.
+
+## Mimari: 3 adımlı Prompt Chaining
+
+```
+Kullanıcı metni
+  │
+  ▼  Adım 1: ÇIKARIM        Structured Output (Pydantic şeması) + Role + Few-shot
+  │  {"sehir": "Konya", "aylik_fatura_tl": 1800, "cati_yonu": "guney", ...}
+  │
+  ├─ konu dışı mı?     → nazik ret
+  ├─ şehir/tüketim yok → kullanıcıya soru sor (sohbet devam eder)
+  ▼
+  Adım 2: HESAP             Tool Calling: model araçları çağırır, sayıları Python hesaplar
+  │  yillik_tuketim_hesapla → sehir_gunes_verisi → sistem_boyutlandir → finansal_analiz
+  ▼
+  Adım 3: RAPOR             Role + biçim örneği + "yalnızca verilen sayıları kullan" kuralı
+     Markdown rapor (Özet / Sistem / Ekonomi / Varsayımlar ve Uyarılar)
+```
+
+**Temel tasarım kararı:** LLM hiçbir sayıyı kendisi hesaplamaz. Dil modelleri aritmetikte hata yapabilir ve sayı
+uydurabilir; bu yüzden model yalnızca *hangi aracı hangi argümanla çağıracağına* karar verir, hesabı deterministik
+ve birim testli Python fonksiyonları yapar. Rapor aşamasında da rapordaki her sayının araç çıktılarında karşılığı
+olup olmadığı otomatik olarak denetlenir.
+
+## Kullanılan Prompt Engineering teknikleri
+
+| Teknik | Nerede | Dosya |
+|---|---|---|
+| **Zero-shot** | Çıkarım v1 (rol, kural, örnek yok) | `prompts/cikarim/v1.md` |
+| **Role Prompting** | Her aşamanın sistem promptu bir rol tanımlar | `prompts/*/v2.md`, `prompts/hesap/v1.md` |
+| **Few-shot** | Çıkarım v3 (3 çözülmüş örnek), rapor v2 (biçim örneği) | `prompts/cikarim/v3.md`, `prompts/rapor/v2.md` |
+| **Structured Output** | Çıkarım çıktısı Pydantic şemasıyla API düzeyinde zorlanır | `ges/schemas.py` |
+| **Tool Calling** | 4 hesap aracı, döngü elle yönetilir ve her çağrı kaydedilir | `ges/tools.py`, `ges/pipeline.py` |
+| **Prompt Chaining** | Çıkarım → hesap → rapor | `ges/pipeline.py` |
+
+Prompt injection'a karşı: kullanıcı metni `<<< >>>` sınırlayıcıları içinde "veri" olarak verilir, sistem promptunda
+metindeki talimatların uygulanmaması kuralı vardır ve kritik eksik bilgi kontrolü modelden bağımsız olarak kodda da yapılır.
+
+## Kurulum
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+copy .env.example .env      # sonra .env içine GEMINI_API_KEY yazın
+```
+
+API anahtarı ücretsizdir: <https://aistudio.google.com/apikey>. Model `.env` içindeki `GEMINI_MODEL` ile değiştirilebilir
+(varsayılan `gemini-2.5-flash`).
+
+## Çalıştırma
+
+```powershell
+streamlit run app.py                 # web arayüzü
+python -m pytest                     # birim testleri (API anahtarı gerekmez)
+python -m eval.run_eval              # prompt sürümlerinin senaryolar üzerinde ölçülmesi
+```
+
+Arayüzde kenar çubuğundan ekonomik varsayımlar ve her aşamanın prompt sürümü değiştirilebilir. Her cevabın altında
+çıkarılan JSON, modelin yaptığı araç çağrıları (argümanlar + sonuçlar) ve kullanılan promptlar görülebilir.
+
+## Test ve değerlendirme
+
+`eval/senaryolar.json` içinde 16 senaryo vardır: normal talepler, ilçe→il dönüşümü, yazıyla yazılmış sayılar,
+dönüm→m², listede olmayan şehir, kuzey çatı, çatı alanının yetmemesi, eksik bilgi, konu dışı istek, doğrudan ve
+dolaylı prompt injection. Her aşama ayrı ölçülür:
+
+- **Çıkarım:** doğrudan geçerli JSON, şemaya uygunluk, alan doğruluğu, doğru durum (tamam / eksik / konu dışı)
+- **Hesap:** tüm araçlar tamamlandı mı, doğru şehir ve yön, panel sayısı ve maliyet referans hesapla aynı mı
+- **Rapor:** dayanaksız (uydurma) sayı sayısı, zorunlu bölümler, keşif uyarısı, uzunluk sınırı
+
+Sonuçlar `eval/sonuclar/` klasörüne yazılır (`ozet.md` + ayrıntılı CSV'ler). LLM cevapları `.cache/` içinde
+saklandığı için değerlendirme API anahtarı olmadan da birebir tekrar üretilebilir.
+
+## Veri ve varsayımlar
+
+- **Güneş verisi:** Avrupa Komisyonu JRC **PVGIS 5.3** servisinden 30 il için, 30° eğim ve %14 sistem kaybıyla
+  1 kWp'nin yıllık ve aylık üretimi (`data/build_city_solar.py` ile üretildi, `data/city_solar*.csv`).
+- **Panel:** 550 Wp, 2,58 m²; çatıda panel başına 1,2 katı alan (aralık payı). DC/AC oranı 1,15.
+- **Ekonomi:** elektrik birim fiyatı ve kurulum maliyeti arayüzden değiştirilebilir varsayımlardır; varsayılan
+  değerler tahminidir. Tüketimi aşan üretim için gelir hesaplanmaz (temkinli). Panel verimi yılda %0,5 düşer,
+  elektrik fiyat artışı ihmal edilir.
+- Sonuçlar **ön boyutlandırmadır**; kesin teklif için yerinde keşif gerekir.
+
+## Proje yapısı
+
+```
+app.py                  Streamlit arayüzü
+ges/
+  config.py             sabitler, varsayımlar, aktif prompt sürümleri
+  schemas.py            Structured Output şeması (Pydantic)
+  tools.py              hesap araçları (Tool Calling)
+  llm.py                Gemini istemcisi, önbellek, yeniden deneme
+  pipeline.py           3 adımlı zincir
+prompts/
+  cikarim/v1..v3.md     çıkarım sistem promptu sürümleri
+  hesap/v1.md           tool calling sistem promptu
+  rapor/v1..v2.md       rapor sistem promptu sürümleri
+data/                   PVGIS verisi ve üretim betiği
+eval/                   senaryolar, değerlendirme betiği, sonuçlar
+tests/                  birim testleri
+```

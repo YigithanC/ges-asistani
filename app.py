@@ -134,14 +134,16 @@ for m in st.session_state.mesajlar:
             detaylari_goster(m["sonuc"], m["surumler"])
 
 # --- Yeni girdi ---------------------------------------------------------------------
-if not st.session_state.mesajlar:
+girdi = st.chat_input("Örn: Kayseri'de evim var, faturam ayda 1500 TL...") or st.session_state.pop("bekleyen", None)
+
+# Örnek butonları yalnızca boş sohbette (ve bu çalıştırmada girdi yokken) gösterilir
+if not st.session_state.mesajlar and not girdi:
     st.caption("Örnekler:")
     for i, ornek in enumerate(ORNEKLER):
         if st.button(ornek, key=f"ornek{i}"):
             st.session_state.bekleyen = ornek
             st.rerun()
 
-girdi = st.chat_input("Örn: Kayseri'de evim var, faturam ayda 1500 TL...") or st.session_state.pop("bekleyen", None)
 if girdi:
     st.session_state.mesajlar.append({"rol": "user", "metin": girdi})
     with st.chat_message("user"):

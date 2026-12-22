@@ -4,6 +4,9 @@ Büyük dil modeli (LLM) ve Prompt Engineering teknikleriyle geliştirilmiş, ç
 santrali (GES) için **ön boyutlandırma ve fizibilite** yapan web uygulaması.
 
 > Dönem projesi: Büyük Dil Modelleri ve Prompt Engineering
+>
+> 📄 **Proje raporu:** [`report/rapor.pdf`](report/rapor.pdf) · Promptlar: [`prompts/`](prompts) ·
+> Test sonuçları: [`eval/sonuclar/ozet.md`](eval/sonuclar/ozet.md)
 
 ## Problem
 
@@ -133,5 +136,18 @@ prompts/
   aracsiz/v1.md         araçsız karşılaştırma promptu (yalnızca değerlendirmede)
 data/                   PVGIS verisi ve üretim betiği
 eval/                   senaryolar, değerlendirme betiği, sonuçlar
+report/
+  figures.py            sonuç grafikleri (eval/sonuclar CSV'lerinden)
+  build_report.py       Türkçe proje raporu (rapor.docx); sayılar CSV'lerden okunur
+  export_pdf.ps1        rapor.docx -> rapor.pdf (Microsoft Word ile)
 tests/                  birim testleri
+```
+
+Raporu yeniden üretmek için:
+
+```powershell
+python -m eval.run_eval
+python -m report.figures
+python -m report.build_report
+powershell -ExecutionPolicy Bypass -File report/export_pdf.ps1
 ```

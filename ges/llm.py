@@ -28,6 +28,10 @@ class AnahtarYokHatasi(RuntimeError):
 KULLANILAN_ONBELLEK: set[str] = set()
 
 
+def anahtar_var() -> bool:
+    return bool(os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY"))
+
+
 @lru_cache(maxsize=1)
 def istemci() -> genai.Client:
     anahtar = os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY")

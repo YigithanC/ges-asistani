@@ -11,16 +11,17 @@ import pandas as pd
 import streamlit as st
 
 from ges import config
-from ges.llm import AnahtarYokHatasi, prompt_oku, prompt_surumleri
+from ges.llm import AnahtarYokHatasi, anahtar_var, prompt_oku, prompt_surumleri
+from ges.ornekler import ORNEKLER
 from ges.pipeline import ZincirSonucu, calistir
 from ges.tools import aylik_uretim_profili, mevcut_sehirler
 
 AYLAR = ["Oca", "Şub", "Mar", "Nis", "May", "Haz", "Tem", "Ağu", "Eyl", "Eki", "Kas", "Ara"]
-ORNEKLER = [
-    "Konya'da müstakil evde oturuyorum, aylık faturam 1800 TL civarı. Çatım güneye bakıyor, yaklaşık 40 m².",
-    "İzmir Bornova'da 3 katlı apartmanın teras çatısı var, 90 metrekare. Ortak alan için ayda 600 kWh harcıyoruz.",
-    "Antalya'da bir pansiyonumuz var, yılda 24 bin kWh tüketiyoruz, bütçemiz 500 bin TL.",
-]
+ANAHTARSIZ_NOT = (
+    "**API anahtarı bulunamadı: demo modu.** Aşağıdaki örnek talepler, varsayılan ayarlarla "
+    "önbellekteki model cevaplarından çalışır. Kendi metninizi denemek veya ayarları değiştirmek için "
+    "ücretsiz bir Gemini anahtarı alıp `.env` dosyasına `GEMINI_API_KEY=...` yazın (README › Kurulum)."
+)
 
 
 def tr_sayi(x: float, ondalik: int = 0) -> str:
@@ -66,6 +67,9 @@ st.write(
     "Evinizi veya işyerinizi kendi cümlelerinizle anlatın: **şehir**, **aylık fatura veya tüketim**, "
     "varsa **çatı alanı, yönü ve bütçe**. Asistan güneş enerjisi sisteminizi ön boyutlandırır."
 )
+
+if not anahtar_var():
+    st.info(ANAHTARSIZ_NOT)
 
 if "mesajlar" not in st.session_state:
     st.session_state.mesajlar = []
@@ -159,7 +163,10 @@ if girdi:
                 durum.update(label="Tamamlandı", state="complete")
         except AnahtarYokHatasi as e:
             st.session_state.mesajlar.pop()  # başarısız mesaj geçmişte kalmasın
-            st.error(str(e))
+            st.error(
+                "Bu talep önbellekte yok ve API anahtarı bulunamadı. Anahtarsız yalnızca örnek talepler "
+                "varsayılan ayarlarla çalışır.\n\n" + str(e)
+            )
             st.stop()
         except Exception as e:  # noqa: BLE001 — kullanıcıya anlaşılır hata göster
             st.session_state.mesajlar.pop()

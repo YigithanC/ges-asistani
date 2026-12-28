@@ -64,6 +64,18 @@ copy .env.example .env      # sonra .env içine GEMINI_API_KEY yazın
 API anahtarı ücretsizdir: <https://aistudio.google.com/apikey>. Model `.env` içindeki `GEMINI_MODEL` ile değiştirilebilir
 (varsayılan `gemini-3.5-flash-lite`).
 
+### Anahtarsız deneme
+
+Model cevapları `.cache/` klasöründe repoyla birlikte gelir, bu yüzden API anahtarı olmadan da şunlar çalışır:
+
+- **Arayüz, demo modunda:** `streamlit run app.py` ile açılır. Üç örnek talep düğmesi, varsayılan ayarlarla tüm
+  zinciri (çıkarım JSON'u, araç çağrıları, rapor, grafik) önbellekten gösterir. Önbellekte olmayan bir metin veya
+  değiştirilmiş ayarlar için anahtar gerekir; arayüz bunu söyler.
+- **Değerlendirme:** `python -m eval.run_eval` tüm sonuçları birebir yeniden üretir.
+- **Birim testleri:** `python -m pytest`.
+
+Örneklerin önbelleği `python -m ges.ornekler` ile (anahtarla) yeniden üretilir.
+
 ## Çalıştırma
 
 ```powershell
@@ -129,6 +141,7 @@ ges/
   tools.py              hesap araçları (Tool Calling)
   llm.py                Gemini istemcisi, önbellek, yeniden deneme
   pipeline.py           3 adımlı zincir
+  ornekler.py           arayüz örnekleri ve anahtarsız demo önbelleği
 prompts/
   cikarim/v1..v3.md     çıkarım sistem promptu sürümleri
   hesap/v1.md           tool calling sistem promptu

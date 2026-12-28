@@ -37,7 +37,8 @@ from ges.llm import prompt_surumleri
 from google.genai import types
 from pydantic import BaseModel
 
-from ges.llm import KULLANILAN_ONBELLEK, prompt_oku, uret
+from ges.llm import KULLANILAN_ONBELLEK, AnahtarYokHatasi, prompt_oku, uret
+from ges.ornekler import ornekleri_calistir
 from ges.pipeline import HesapSonucu, _json_ayikla, cikarim, hesap, rapor, varsayilan_varsayimlar
 from ges.schemas import KullaniciIhtiyaci
 from ges.tools import finansal_analiz, sehir_gunes_verisi, sistem_boyutlandir, yillik_tuketim_hesapla
@@ -439,6 +440,14 @@ def main() -> None:
         print(f"\nAPI hatası ({e.code}): {e.message}\nÖnbellek korunur; kota yenilenince tekrar çalıştırın.")
         sys.exit(1)
     ozet_yaz()
+    if a.asama == "hepsi" and not a.surum:
+        # Arayüz örnekleri (anahtarsız demo): önbellekleri kullanılmış sayılır, temizlikte silinmez
+        print("== arayüz örnekleri")
+        try:
+            for ornek, durum in ornekleri_calistir():
+                print(f"   {durum:12} {ornek[:60]}")
+        except AnahtarYokHatasi:
+            print("   önbellekte yok ve API anahtarı bulunamadı: python -m ges.ornekler")
     if a.onbellek_temizle and a.asama == "hepsi" and not a.surum:
         eski = [p for p in config.CACHE_DIR.glob("*.json") if p.name not in KULLANILAN_ONBELLEK]
         for p in eski:
